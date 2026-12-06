@@ -1,0 +1,33 @@
+====================================================================
+STUDENT PERFORMANCE PREDICTION - END-TO-END ML PIPELINE
+====================================================================
+[1/5] Loaded existing raw dataset: student_performance_raw.csv
+
+[2/5] Data Cleaning & Feature Engineering Summary:
+  - raw_rows: 1200
+  - raw_missing_cells: 294
+  - dropped_missing_target: 11
+  - duplicates_removed: 19
+  - outliers_replaced_with_nan: 11
+  - cleaned_rows: 1170
+  - remaining_missing_cells: 291
+  - Train/Test split: 936 train / 234 test samples
+
+[3/5] Generated 2 EDA plots in outputs/figures/
+
+[4/5] Model Evaluation Benchmark (5-Fold CV + Holdout Test):
+            Model  CV R2 Mean  CV R2 Std  Test R2   RMSE    MAE
+ Ridge Regression      0.8331     0.0262   0.8618 3.2725 2.5611
+Linear Regression      0.8321     0.0253   0.8617 3.2737 2.5627
+Gradient Boosting      0.7834     0.0258   0.8328 3.6004 2.9011
+    Random Forest      0.7300     0.0181   0.7926 4.0090 3.1637
+    Decision Tree      0.5815     0.0168   0.6357 5.3139 4.2341
+
+  >> Selected Best Model: Ridge Regression
+
+[5/5] Sample Student Predictions:
+student_id  study_hours_per_week  attendance_pct  previous_score  predicted_score predicted_grade  status
+    NEW_01                  20.0            91.0            81.0            99.37              A+    Pass
+    NEW_02                  14.0            80.0            68.0            78.68               B    Pass
+    NEW_03                   5.5            58.0            44.0            44.43               F At Risk
+====================================================================

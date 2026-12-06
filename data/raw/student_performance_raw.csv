@@ -1,0 +1,1201 @@
+student_id,gender,age,study_hours_per_week,attendance_pct,previous_score,sleep_hours,tutoring_sessions,parental_education,internet_access,extracurricular,family_support,assignments_completed_pct,screen_time_hours,final_score
+STU2179,Male,18.0,16.8,,68.6,8.9,6.0,,Yes,No,High,63.5,2.6,89.0
+STU1866,F,19.0,19.4,86.8,69.0,8.0,2.0,Associate,Yes,Yes,Low,69.8,3.4,79.6
+STU1102,Female,16.0,11.1,78.9,60.2,7.0,5.0,High School,No,No,High,68.4,4.5,70.8
+STU1440,Female,17.0,33.9,85.0,66.8,8.1,2.0,Bachelor,No,Yes,Low,78.3,4.4,95.9
+STU1059,Male,16.0,24.0,63.6,45.1,8.8,5.0,High School,Yes,No,Low,62.5,2.6,69.0
+STU2121,Female,19.0,12.7,89.3,56.5,5.3,0.0,High School,Yes,No,Medium,86.6,3.8,73.3
+STU1324,Female,19.0,21.3,76.8,89.3,7.1,2.0,Associate,Yes,Yes,Medium,80.3,6.0,95.4
+STU1975,Male,15.0,9.6,98.2,80.8,7.0,5.0,Associate,Yes,No,High,100.0,4.4,93.4
+STU1412,Female,15.0,18.5,95.1,73.2,7.3,4.0,High School,Yes,No,High,84.9,1.5,90.0
+STU1856,Male,16.0,16.0,85.5,,8.0,0.0,Bachelor,Yes,Yes,High,87.2,4.3,84.5
+STU1821,M,16.0,29.0,89.3,57.0,7.8,1.0,Associate,No,Yes,Medium,90.7,1.3,87.8
+STU1045,Female,17.0,16.9,90.7,59.7,5.9,6.0,Bachelor,Yes,Yes,Low,95.0,5.9,78.9
+STU1050,Male,15.0,,88.1,,,2.0,Bachelor,Yes,Yes,Low,83.4,5.5,89.3
+STU1850,Female,16.0,11.4,79.7,73.5,5.6,6.0,Master,Yes,Yes,Medium,75.6,2.5,89.8
+STU1241,Female,20.0,16.0,80.7,76.4,5.7,4.0,Bachelor,Yes,No,Medium,80.0,1.9,89.1
+STU1171,Male,20.0,19.3,62.2,85.1,6.9,6.0,High School,Yes,No,High,58.8,3.3,91.4
+STU1524,Female,15.0,10.1,63.5,71.3,8.2,0.0,Bachelor,Yes,Yes,Low,55.0,2.5,76.5
+STU1766,male,20.0,21.2,88.5,97.5,8.6,2.0,Bachelor,Yes,Yes,Medium,83.1,6.6,96.6
+STU1839,Male,20.0,10.7,77.8,85.2,7.2,3.0,Associate,Yes,No,Medium,86.2,,85.9
+STU1424,Male,20.0,16.1,82.2,66.5,9.0,0.0,High School,No,Yes,High,60.8,1.9,76.6
+STU1381,Female,16.0,10.0,94.3,65.7,6.1,1.0,Associate,Yes,Yes,,75.9,1.2,75.9
+STU1610,Male,18.0,33.7,87.1,79.7,6.4,4.0,Bachelor,Yes,Yes,Medium,86.0,3.9,100.0
+STU1677,Female,19.0,12.2,81.3,91.7,4.0,6.0,High School,No,Yes,Low,84.7,3.4,88.0
+STU1345,Female,15.0,7.8,81.5,47.7,6.2,4.0,High School,Yes,No,Medium,86.9,2.5,70.6
+STU1110,Female,16.0,17.9,74.7,73.8,7.0,5.0,Associate,Yes,Yes,High,65.3,4.5,86.0
+STU1278,Female,19.0,7.8,89.9,40.5,6.9,6.0,Bachelor,n,Yes,High,100.0,6.0,69.8
+STU1678,Female,15.0,11.1,85.6,86.3,8.3,4.0,Associate,Yes,Yes,Medium,74.7,6.1,88.6
+STU1571,Male,16.0,11.8,79.4,71.0,6.2,2.0,,Yes,Yes,Medium,73.9,0.6,81.4
+STU1359,Female,18.0,21.3,86.5,55.5,8.4,1.0,Associate,Yes,Yes,Medium,69.5,3.8,77.2
+STU1599,female,18.0,19.7,100.0,60.4,5.2,0.0,Associate,No,No,Low,86.2,3.0,78.6
+STU1391,Female,120.0,17.2,81.3,63.0,6.6,5.0,Master,Yes,No,High,61.4,3.5,80.4
+STU1894,Male,17.0,12.3,78.3,77.9,7.3,0.0,Associate,Yes,Yes,High,85.9,3.9,81.8
+STU1693,Male,19.0,2.1,98.1,70.4,8.4,2.0,High School,Yes,Yes,Medium,82.4,3.4,73.5
+STU1728,Male,16.0,14.0,80.0,72.4,5.9,5.0,High School,Yes,No,Low,87.2,3.0,78.6
+STU1363,Male,15.0,19.4,72.6,70.1,9.1,3.0,Bachelor,No,Yes,Medium,75.2,1.7,78.9
+STU1597,Female,15.0,,68.3,61.6,7.5,2.0,Master,Yes,No,Low,70.5,4.8,76.7
+STU1428,Female,15.0,17.9,82.6,71.2,7.7,4.0,Master,Yes,Yes,High,100.0,2.0,95.7
+STU1071,Male,15.0,15.6,80.6,88.1,8.0,5.0,Bachelor,Yes,Yes,Low,62.1,3.3,84.0
+STU1322,Male,15.0,17.1,89.1,69.3,6.8,2.0,Bachelor,Yes,No,High,85.4,6.2,85.4
+STU1653,,15.0,16.0,72.5,69.4,6.7,6.0,High School,Yes,Yes,High,76.1,3.3,85.8
+STU2066,,20.0,11.6,84.7,70.6,6.7,5.0,Associate,No,Yes,High,100.0,2.6,87.6
+STU1108,Male,19.0,20.1,93.4,87.2,7.1,1.0,Associate,Yes,No,Medium,85.6,3.4,97.2
+STU2109,Female,18.0,15.8,80.7,82.6,7.2,3.0,Associate,Yes,No,High,92.1,4.9,92.6
+STU1356,,17.0,9.3,85.8,69.5,7.7,5.0,Master,Yes,Yes,High,69.7,5.6,82.0
+STU1951,Female,18.0,19.7,82.1,59.6,6.3,2.0,PhD,n,Yes,High,78.2,2.6,84.4
+STU1343,Female,16.0,15.3,84.1,49.8,7.5,0.0,High School,Yes,No,Medium,79.9,5.1,67.5
+STU1355,Male,18.0,18.9,69.4,40.9,7.2,0.0,Master,Yes,No,Medium,62.0,2.5,68.8
+STU1024,Female,17.0,11.7,73.4,77.5,7.5,4.0,High School,No,No,High,82.7,5.2,80.0
+STU1044,Male,18.0,13.7,68.5,83.7,5.9,0.0,Bachelor,No,No,Low,78.5,6.4,75.0
+STU1244,Female,18.0,15.0,85.1,94.8,7.4,0.0,Associate,Yes,Yes,Medium,77.7,4.0,98.4
+STU1738,Male,16.0,12.1,78.8,80.2,4.0,5.0,Bachelor,No,No,Low,83.7,5.2,81.7
+STU2136,Male,18.0,,81.6,88.3,7.0,4.0,High School,No,No,Medium,76.6,4.6,89.6
+STU1368,Female,15.0,17.1,60.0,78.0,7.0,3.0,High School,Yes,No,Low,66.9,1.8,86.3
+STU1164,Male,17.0,22.9,91.9,66.4,5.3,2.0, master ,Yes,No,High,82.1,5.9,89.8
+STU2116,Male,16.0,20.1,66.4,57.4,7.8,5.0,High School,Yes,No,High,71.5,1.9,83.4
+STU1333,Female,20.0,9.7,68.8,88.3,6.6,0.0,Master,Yes,No,Medium,81.1,2.5,89.1
+STU1989,Male,15.0,16.9,63.6,70.5,8.0,3.0,Master,No,Yes,Low,61.9,1.9,78.5
+STU2173,Male,15.0,21.5,76.1,73.2,8.6,2.0,Master,Yes,Yes,Medium,62.8,,90.3
+STU2002,Male,19.0,27.9,70.0,50.6,6.9,6.0,Associate,No,Yes,Medium,74.6,3.5,76.9
+STU1378,Male,16.0,14.8,73.5,83.3,8.2,2.0,High School,Yes,No,Medium,83.2,5.1,83.8
+STU1310,Male,5.0,13.6,66.9,70.9,7.4,2.0,Bachelor,Yes,Yes,Medium,67.6,4.3,83.0
+STU1156,Female,19.0,13.7,100.0,55.8,6.8,6.0,Associate,Yes,No,Low,87.3,3.3,80.7
+STU1211,Female,19.0,9.3,80.2,61.1,7.7,5.0,Master,Yes,Yes,High,80.2,3.2,82.9
+STU1087,Female,19.0,16.5,100.0,59.9,6.1,3.0,High School,Yes,No,Low,100.0,4.5,81.6
+STU1169,Male,15.0,12.9,72.1,83.2,6.3,4.0, master ,Yes,Yes,Medium,65.8,2.7,86.7
+STU1995,Female,20.0,24.5,89.6,61.4,7.5,4.0,High School,Yes,No,High,91.0,2.7,92.4
+STU1052,Male,15.0,9.5,84.1,56.4,4.9,0.0,Associate,Yes,Yes,Low,79.0,3.9,69.8
+STU1439,Female,19.0,24.2,79.3,54.0,,,Bachelor,Yes,Yes,High,85.2,1.5,82.8
+STU1550,Male,17.0,8.6,84.7,27.6,7.3,4.0,Associate,Yes,Yes,Medium,77.7,5.2,65.3
+STU1491,Female,16.0,15.9,79.0,37.1,6.8,, bachelor ,Yes,Yes,Medium,76.5,1.7,64.4
+STU1426,Female,15.0,11.3,60.3,87.2,6.7,6.0,Bachelor,No,Yes,Low,72.3,4.3,80.0
+STU1136,,16.0,25.3,71.8,99.0,5.5,4.0,Bachelor,Yes,Yes,Low,76.5,1.3,100.0
+STU1334,Female,17.0,7.5,94.8,85.6,8.9,2.0,High School,Yes,No,Medium,100.0,4.5,85.8
+STU1055,Female ,17.0,17.1,81.7,99.0,5.3,4.0,High School,Yes,No,High,70.0,2.1,100.0
+STU1079,Female,20.0,4.6,76.9,74.1,6.3,2.0,High School,No,Yes,Medium,74.5,4.5,72.5
+STU1431,Female,20.0,11.5,87.6,67.8,6.6,5.0,High School,Yes,Yes,Medium,75.2,5.6,79.7
+STU1185,Female,19.0,19.7,74.4,55.4,6.0,3.0,High School,Yes,Yes,Medium,82.2,1.6,81.1
+STU1057,Male,18.0,10.4,73.5,64.9,6.1,5.0,Master,Yes,No,Medium,80.1,4.3,78.3
+STU1943,Male,18.0,12.4,72.7,44.5,6.3,1.0,High School,Yes,Yes,Medium,72.1,5.1,64.4
+STU1851,Male,20.0,10.5,67.4,47.4,5.8,0.0,Bachelor,Yes,No,Medium,57.1,3.8,61.5
+STU2164,Male,16.0,11.4,79.5,68.7,,0.0,Associate,Yes,No,Medium,85.5,5.5,72.1
+STU1219,Female,20.0,5.3,88.4,70.0,7.9,2.0,Associate,No,Yes,Medium,92.9,5.8,75.1
+STU1845,Male,16.0,20.5,74.7,57.7,6.8,5.0,Bachelor,Yes,Yes,Low,,2.1,82.1
+STU1114,Female,16.0,12.9,67.9,59.1,8.3,2.0,Associate,Yes,Yes,Medium,65.2,3.2,73.3
+STU1549,Female,15.0,1.0,72.3,53.8,6.5,3.0,Master,No,No,Medium,79.7,4.8,61.3
+STU2019,Male,20.0,23.7,92.2,59.0,5.6,1.0,Master,Yes,No,Low,81.1,4.8,79.6
+STU2073,Male,16.0,12.5,90.9,41.4,7.0,0.0,Bachelor,Yes,No,Medium,68.1,5.6,62.0
+STU1175,Male,19.0,23.1,69.2,85.1,5.5,3.0,Associate,No,No,Low,60.2,4.9,83.5
+STU2023,Female,20.0,21.1,73.3,78.2,6.1,6.0,High School,Yes,No,High,68.0,1.9,84.0
+STU1616,Female,17.0,3.8,78.4,45.5,6.9,2.0,Bachelor,No,No,High,76.6,5.3,63.7
+STU1514,Male,16.0,24.1,82.1,80.0,6.7,3.0,Bachelor,Yes,No,Medium,81.4,3.3,91.2
+STU1462,,19.0,29.0,85.5,71.8,8.3,0.0,Bachelor,Yes,No,Medium,100.0,4.8,99.6
+STU1287,Male,18.0,16.4,68.4,93.9,6.3,1.0,PhD,Yes,No,Medium,63.8,4.4,91.2
+STU1382,Female,15.0,11.6,77.3,99.0,5.2,5.0,High School,Yes,No,Medium,72.8,2.3,91.7
+STU2008,Male,16.0,16.3,56.3,76.9,6.9,1.0,Bachelor,Yes,Yes,Medium,63.9,3.0,80.7
+STU1671,Male,19.0,15.4,84.1,81.5,7.8,6.0,High School,No,Yes,High,72.6,4.8,87.5
+STU1535,Male,16.0,11.6,82.5,69.4,5.5,3.0,Associate,Yes,Yes,Medium,85.7,3.8,82.4
+STU1910,Male,20.0,14.5,81.3,65.4,6.2,4.0,High School,Yes,Yes,Low,80.7,2.2,79.8
+STU1293,Female,20.0,19.5,77.2,52.1,5.5,1.0,Bachelor,Yes,No,Medium,84.2,4.4,71.2
+STU1124,Male,16.0,12.5,80.9,70.5,8.8,3.0,High School,No,Yes,Medium,89.0,3.0,79.5
+STU1583,Male,19.0,18.1,79.3,59.4,7.0,1.0,Master,Yes,Yes,Low,74.9,5.0,83.2
+STU1141,Male,19.0,20.7,88.0,96.3,7.0,,Bachelor,No,Yes,Medium,88.0,4.2,91.3
+STU1736,Female,19.0,15.5,81.0,89.8,8.0,1.0,High School,yes,Yes,Medium,,3.5,86.3
+STU1082,Male,15.0,16.7,84.6,68.7,7.6,2.0,Bachelor,Yes,Yes,Medium,95.1,2.2,95.0
+STU1882,Female,16.0,21.6,100.0,65.5,4.7,2.0,Master,Yes,No,Low,99.5,5.1,88.4
+STU1740,Male,16.0,,,63.9,5.9,2.0,Bachelor,No,No,,92.7,,78.3
+STU2102,Male,20.0,6.2,72.4,71.5,6.0,2.0,Bachelor,Yes,Yes,High,58.4,1.8,80.8
+STU1909,Male,15.0,24.0,73.6,84.5,7.3,0.0,Bachelor,Yes,No,Medium,72.1,1.7,91.7
+STU2167,Female,15.0,12.4,98.3,90.0,8.7,1.0,Bachelor,Yes,Yes,High,92.7,4.3,100.0
+STU1937,Female,16.0,7.6,100.0,55.9,6.8,6.0,High School,Yes,Yes,Medium,94.1,4.8,74.6
+STU1372,Male,18.0,5.3,73.2,62.2,7.4,2.0,Master,Yes,Yes,Low,65.2,2.2,65.3
+STU1890,,17.0,16.5,62.9,72.0,5.2,2.0,High School,Yes,Yes,Medium,71.2,4.5,72.7
+STU1157,Male,19.0,17.1,84.0,59.8,7.0,6.0, bachelor ,Yes,No,Medium,83.4,3.7,82.9
+STU1992,Female,20.0,22.9,74.7,81.4,5.8,6.0,Bachelor,No,Yes,High,72.3,2.3,92.8
+STU1622,Male,15.0,25.8,64.3,59.1,8.0,1.0,Bachelor,Yes,No,Low,71.3,3.6,71.5
+STU2038,Male,20.0,13.1,96.2,63.1,8.1,2.0,PhD,Yes,No,Medium,73.6,1.9,88.1
+STU1245,Female,19.0,14.6,71.5,53.9,7.0,6.0,Associate,No,No,High,84.3,2.7,73.2
+STU1159,Female,15.0,18.2,82.0,69.6,6.3,2.0,Master,No,Yes,Medium,82.0,3.1,88.4
+STU1746,Male,16.0,18.5,91.8,55.3,7.8,0.0,Bachelor,Yes,Yes,Low,83.0,1.4,78.5
+STU1193,Male,16.0,7.4,88.8,57.1,8.0,4.0,Associate,yes,No,Medium,85.2,2.4,73.1
+STU1534,Female ,20.0,1.8,100.0,55.1,6.5,4.0,High School,No,Yes,Medium,76.7,1.0,
+STU1904,Male,20.0,17.1,85.1,48.9,8.5,5.0,Bachelor,Yes,No,Medium,75.7,1.3,75.6
+STU2004,Male,19.0,9.2,97.6,74.1,7.4,2.0,Bachelor,Yes,Yes,Medium,78.4,3.3,89.9
+STU2070,Male,16.0,20.0,85.6,61.3,7.4,4.0,High School,Yes,No,Medium,92.3,3.4,88.9
+STU1414,Female,19.0,15.9,63.5,49.9,6.4,6.0,Bachelor,Yes,Yes,Low,59.6,1.6,72.5
+STU1676,M,20.0,18.2,82.9,74.1,7.7,0.0,High School,No,Yes,High,,3.8,86.8
+STU1328,Female,18.0,18.8,76.4,67.8,7.5,2.0,Associate,Yes,Yes,High,69.7,4.6,81.1
+STU1129,Male,,12.2,87.6,88.6,,0.0,Bachelor,No,Yes,Medium,87.9,5.3,86.1
+STU1695,Female,19.0,14.8,100.0,86.6,5.5,5.0,Associate,Yes,No,High,97.2,3.6,100.0
+STU1631,Female,17.0,18.5,78.1,65.2,8.8,4.0,Associate,No,No,Low,89.8,3.7,80.7
+STU1275,Female,15.0,12.4,64.8,74.6,7.4,0.0,Master,Yes,No,Medium,73.0,3.3,77.1
+STU2148,Female,19.0,17.2,88.6,61.5,5.2,1.0,Master,No,No,Medium,86.8,0.7,85.0
+STU1309,Male,15.0,21.1,87.4,73.4,6.9,1.0,Bachelor,Yes,Yes,Medium,84.5,1.4,92.1
+STU1234,Female,15.0,17.5,79.8,60.3,6.5,3.0,High School,Yes,Yes,Medium,64.1,4.6,80.4
+STU2048,Female,18.0,,82.3,62.7,8.9,4.0,Bachelor,Yes,No,Medium,81.4,2.7,82.7
+STU1623,Female,19.0,21.1,80.7,77.4,6.7,2.0,High School,yes,Yes,High,77.3,6.8,92.9
+STU1644,Male,20.0,9.7,73.5,67.9,8.8,6.0,High School,Yes,Yes,Low,82.5,2.9,74.0
+STU1479,Female,16.0,14.7,86.9,71.6,8.0,2.0,Master,Yes,No,Medium,98.5,4.8,90.2
+STU1472,Male,19.0,15.2,70.9,80.7,5.0,6.0,High School,No,No,High,76.6,2.8,88.4
+STU1926,Male,17.0,24.5,80.0,50.9,5.5,6.0,Bachelor,Yes,Yes,Medium,68.2,5.5,78.5
+STU2098,Female,15.0,16.6,98.4,55.5,6.4,5.0,High School,No,No,Medium,81.0,4.4,72.1
+STU1627,Female,19.0,,86.0,58.1,8.3,0.0,Bachelor,Yes,Yes,Medium,74.4,1.4,82.3
+STU1395,Male,20.0,16.8,100.0,69.4,7.3,0.0,Bachelor,Yes,Yes,Low,92.9,4.7,82.4
+STU1637,Female,16.0,19.5,86.7,65.2,7.1,1.0,High School,No,No,Low,63.7,3.5,71.7
+STU1768,Male,20.0,23.3,66.3,66.8,6.7,6.0,Bachelor,Yes,No,Medium,56.0,3.8,86.1
+STU1533,Male,17.0,19.9,,78.0,7.5,6.0,Associate,Yes,No,Low,72.6,6.9,91.6
+STU1718,Male,19.0,21.6,81.3,63.8,4.3,6.0,Master,Yes,Yes,Medium,84.8,3.5,86.6
+STU1667,Female,15.0,18.4,81.2,50.7,7.0,6.0,High School,Yes,No,Low,72.3,3.1,73.1
+STU1598,Female,17.0,,83.9,61.2,6.3,5.0,Associate,Yes,Yes,Medium,92.2,5.6,70.4
+STU1482,Male,19.0,20.3,64.2,78.7,6.2,2.0,Associate,Yes,No,Medium,71.2,4.8,87.6
+STU2103,Female,20.0,32.0,95.4,55.9,8.8,2.0,Bachelor,Yes,Yes,Medium,82.2,4.3,81.8
+STU1315,Male,20.0,20.6,83.0,63.7,7.5,6.0,High School,Yes,Yes,Low,92.4,4.7,87.2
+STU1729,Male,16.0,17.1,67.2,38.2,5.4,0.0,High School,Yes,Yes,Low,80.5,3.6,66.6
+STU1210,Female,20.0,16.3,74.3,66.5,6.0,3.0,Bachelor,Yes,No,High,76.9,2.4,82.5
+STU1934,Female,16.0,10.2,66.1,59.5,8.6,5.0,Bachelor,Yes,No,Medium,81.7,4.6,69.6
+STU1434,Female,18.0,13.3,78.0,55.7,6.7,4.0,Bachelor,Yes,Yes,High,72.0,2.8,81.6
+STU1329,Female,18.0,20.1,88.3,58.3,7.4,3.0,High School,Yes,No,Medium,82.3,5.3,80.4
+STU1261,Male,20.0,11.7,74.9,39.6,7.2,2.0, high school ,Yes,Yes,Low,74.0,1.2,64.6
+STU2117,Male,18.0,21.0,64.3,54.0,,1.0,Bachelor,Yes,No,,65.7,1.7,71.0
+STU1307,Male,16.0,14.0,70.2,57.5,7.7,3.0,Bachelor,Yes,No,Medium,78.7,5.2,72.7
+STU2067,Male,17.0,13.3,100.0,88.3,5.0,2.0,High School,Yes,Yes,Medium,87.5,5.5,95.8
+STU1928,Female,16.0,16.4,98.5,74.7,6.5,0.0,Master,Yes,No,Medium,92.9,0.5,92.9
+STU2025,Female,19.0,14.1,90.7,66.8,8.6,5.0,Bachelor,Yes,No,Medium,87.8,4.2,78.7
+STU1271,Male,20.0,15.9,84.0,65.1,4.6,1.0,Bachelor,Yes,Yes,Medium,74.1,2.7,75.4
+STU1291,Female,20.0,,79.6,68.2,7.5,6.0,Bachelor,Yes,Yes,High,80.6,2.3,87.3
+STU1813,Female,17.0,20.4,85.2,64.0,5.4,3.0,Bachelor,Yes,Yes,High,78.6,2.6,82.4
+STU1097,Male,20.0,20.5,64.2,99.0,6.6,5.0,Bachelor,Yes,No,Medium,53.9,2.7,92.6
+STU1888,Male,15.0,5.0,65.0,64.0,8.9,4.0,High School,No,No,Medium,74.6,2.9,71.1
+STU1819,Female,16.0,13.5,98.0,86.7,5.5,4.0,Associate,Yes,No,Low,82.9,3.3,88.8
+STU1032,Female,16.0,10.1,77.4,60.5,7.7,4.0,Associate,No,Yes,High,86.0,3.5,74.7
+STU1763,Male,17.0,16.5,83.6,70.3,4.6,6.0,Master,Yes,Yes,Low,91.6,3.7,87.1
+STU1954,Male,16.0,24.1,68.0,70.1,8.6,4.0,High School,Yes,No,High,59.4,2.4,84.0
+STU1320,Female,17.0,20.6,71.5,62.8,6.4,3.0,High School,Yes,Yes,Medium,,7.0,74.7
+STU1299,Female,19.0,7.4,78.1,64.9,7.6,4.0,Associate,No,No,Medium,91.8,3.8,80.2
+STU1200,Male,18.0,12.9,90.7,60.4,7.9,4.0, bachelor ,No,No,High,71.9,5.3,73.6
+STU1561,Male,16.0,30.6,60.2,59.7,9.8,0.0,High School,Yes,Yes,Medium,60.6,5.0,72.1
+STU1179,Female,18.0,9.3,90.5,63.6,6.2,2.0,High School,Yes,No,Medium,96.0,4.6,79.1
+STU2132,Female,18.0,14.4,74.0,81.9,5.9,1.0,Master,No,No,High,85.7,3.3,84.0
+STU1089,Male,19.0,13.6,73.2,63.1,8.0,1.0,High School,Yes,No,Medium,82.0,3.0,69.0
+STU1788,Male,20.0,17.3,96.8,55.9,6.9,0.0,High School,Yes,No,Low,82.1,4.8,71.8
+STU1725,Male,17.0,14.0,95.7,64.8,8.0,6.0,Bachelor,Yes,Yes,High,92.4,5.0,97.1
+STU1827,Female,19.0,3.6,77.7,55.3,6.4,4.0,Associate,Yes,No,High,80.4,2.1,76.0
+STU1209,Male,17.0,26.4,90.6,76.1,5.8,2.0,Bachelor,Yes,No,High,93.7,1.0,98.7
+STU2040,Male,19.0,5.2,97.0,76.5,5.1,2.0,,Yes,Yes,Medium,86.6,1.1,89.0
+STU1297,Female,15.0,16.1,94.7,,5.5,6.0,Bachelor,Yes,No,Medium,87.7,4.8,78.0
+STU1998,Male,20.0,12.9,63.4,79.6,7.1,3.0,High School,Yes,No,High,66.9,5.2,80.3
+STU1498,Female,19.0,9.7,64.6,66.0,6.6,2.0,Bachelor,Yes,No,,79.9,0.8,79.4
+STU1835,Female,19.0,16.8,73.3,81.2,6.2,1.0,Master,Yes,No,Medium,82.3,6.4,80.4
+STU1430,Female,20.0,18.6,79.2,80.9,7.3,5.0,High School,No,Yes,Medium,80.3,2.3,
+STU1507,Male,16.0,26.3,77.9,66.0,8.2,3.0,Bachelor,Yes,No,High,61.1,6.2,82.5
+STU1831,Female,15.0,21.7,,69.3,6.1,5.0, master ,Yes,Yes,Low,97.5,3.4,92.0
+STU1694,Male,17.0,5.0,93.1,65.3,6.5,1.0,PhD,Yes,Yes,High,73.7,5.5,80.5
+STU1011,Male,15.0,15.3,100.0,81.0,6.5,4.0,High School,Yes,No,Medium,91.6,2.7,91.8
+STU1848,Female,19.0,16.0,79.4,64.8,7.5,6.0, master ,Yes,Yes,High,80.1,5.9,87.2
+STU1463,Female,15.0,19.9,83.4,58.9,5.5,4.0,Associate,Yes,Yes,Medium,92.4,0.5,87.3
+STU1199,Male,15.0,9.1,82.5,92.8,7.5,0.0,Bachelor,Yes,Yes,Medium,70.4,2.1,91.7
+STU1060,Male,17.0,23.4,98.2,71.3,9.2,4.0,Bachelor,No,No,Medium,83.0,2.5,90.9
+STU1907,Female,19.0,16.5,79.2,60.9,5.7,2.0,,No,No,Medium,85.9,3.7,75.2
+STU1997,Female,15.0,17.6,79.3,67.0,6.3,0.0,PhD,Yes,No,Medium,72.9,0.5,86.0
+STU1276,Male,15.0,19.2,73.8,65.0,7.7,5.0,Bachelor,Yes,No,Medium,77.9,3.6,79.9
+STU1809,Female,19.0,23.0,72.1,68.8,4.1,0.0,Associate,Yes,Yes,Low,64.5,4.6,77.2
+STU1908,Male,19.0,23.6,95.2,75.8,8.9,2.0,PhD,Yes,No,Medium,97.5,3.9,95.9
+STU1658,Male,16.0,20.7,97.9,67.5,5.6,4.0,High School,Yes,No,,100.0,5.0,86.0
+STU1957,Female,18.0,12.2,100.0,45.6,7.8,3.0,Bachelor,Yes,No,High,87.0,3.1,77.2
+STU1886,Male,19.0,12.8,77.7,83.4,5.7,,Associate,Yes,No,Medium,78.6,6.5,79.9
+STU1221,Male,17.0,10.9,86.7,98.2,6.2,0.0,High School,Yes,No,Low,84.9,3.4,92.4
+STU1789,Female,20.0,12.9,72.9,64.0,7.7,4.0,Master,Yes,No,High,77.3,1.6,75.7
+STU1712,Female,17.0,22.7,86.0,64.0,6.4,5.0, master ,Yes,No,Medium,79.2,5.1,89.3
+STU1714,Female,19.0,16.9,85.8,70.3,6.2,2.0,Master,Yes,Yes,High,84.3,4.1,91.8
+STU2113,Female,19.0,17.0,82.1,67.0,6.9,1.0,Master,Yes,No,Medium,82.4,4.2,82.8
+STU1395,Male,20.0,16.8,100.0,69.4,7.3,0.0,Bachelor,Yes,Yes,Low,92.9,4.7,82.4
+STU1790,Female,15.0,16.6,74.0,82.6,6.4,3.0,High School,No,No,Low,70.6,2.8,81.5
+STU1416,Male,16.0,33.3,83.9,52.3,6.6,3.0,Associate,Yes,Yes,Low,80.6,3.6,84.3
+STU1899,Male,18.0,,51.8,75.7,7.6,2.0,Bachelor,Yes,No,Medium,56.1,6.4,80.0
+STU1935,Female,16.0,12.2,81.0,84.8,6.1,2.0,Associate,Yes,No,Medium,90.4,3.2,85.9
+STU1266,Male,18.0,17.9,93.2,71.2,7.0,3.0,High School,Yes,No,Medium,83.1,4.1,78.6
+STU1632,Female,18.0,24.0,91.9,,7.5,1.0,High School,Yes,Yes,High,100.0,2.1,100.0
+STU1248,Male,16.0,8.2,75.0,77.8,6.6,5.0,Associate,Yes,No,Medium,73.9,5.7,74.6
+STU1683,Male,16.0,13.2,-10.0,91.6,10.0,,High School,Yes,Yes,Low,82.9,2.7,82.1
+STU1559,Female,20.0,18.8,100.0,58.7,7.6,1.0, high school ,Yes,Yes,High,87.8,2.7,87.8
+STU2137,Male,15.0,35.5,65.4,75.3,5.5,2.0,Bachelor,Yes,Yes,High,56.5,4.2,91.2
+STU1968,Male,16.0,25.2,67.3,70.4,6.8,1.0,Bachelor,Yes,Yes,Low,71.3,6.0,80.1
+STU2005,Female,15.0,8.4,100.0,76.5,4.8,3.0,PhD,Yes,No,High,87.4,6.3,93.0
+STU1985,Male,18.0,20.9,65.7,69.3,7.8,6.0,Master,Yes,No,Low,63.1,4.5,84.0
+STU1295,Female,20.0,11.6,95.4,74.2,9.7,4.0,High School,Yes,No,High,100.0,0.5,93.1
+STU1520,Female,20.0,6.7,86.4,,7.6,1.0,Master,No,No,Low,84.6,3.6,70.7
+STU1771,Male,17.0,2.9,89.0,61.3,7.6,2.0,Master,No,No,Medium,83.6,5.5,73.1
+STU1084,Male,16.0,4.4,,84.3,6.4,4.0,Bachelor,Yes,Yes,Medium,82.0,3.2,80.9
+STU1232,Male,17.0,14.7,88.2,57.2,7.8,5.0,High School,Yes,Yes,Medium,83.9,4.2,77.2
+STU1621,Female,19.0,12.2,66.8,65.3,9.2,1.0,High School,Yes,Yes,High,80.9,4.0,68.3
+STU1334,Female,17.0,7.5,94.8,85.6,8.9,2.0,High School,Yes,No,Medium,100.0,4.5,85.8
+STU1130,Female,17.0,15.5,83.6,86.3,7.5,3.0,Associate,Yes,No,High,79.8,3.3,95.9
+STU2012,Female,16.0,31.7,84.5,57.2,8.1,2.0, master ,Yes,No,High,79.2,2.8,92.1
+STU1645,Female,19.0,15.0,68.4,66.1,7.2,6.0,Bachelor,Yes,Yes,Medium,83.4,3.2,83.0
+STU1974,,20.0,21.8,76.4,55.8,8.2,1.0,Bachelor,Yes,No,Medium,70.0,3.6,78.2
+STU1383,Female,18.0,17.8,70.2,59.0,7.0,5.0, phd ,No,Yes,Medium,81.7,4.6,79.3
+STU1868,Female,17.0,6.5,94.5,85.2,7.8,3.0, high school ,Yes,Yes,Medium,94.3,1.0,89.6
+STU1543,Female,20.0,13.7,81.6,56.0,5.9,6.0,Bachelor,No,No,High,91.6,2.3,78.8
+STU1558,Female,20.0,19.3,87.7,69.4,4.9,1.0,High School,Yes,Yes,High,94.8,4.4,89.7
+STU1875,Female,18.0,25.3,60.7,78.5,7.4,3.0,PhD,Yes,Yes,Medium,58.4,5.6,91.8
+STU1332,Male,18.0,12.8,92.5,75.0,7.3,2.0,Bachelor,Yes,No,Low,69.8,5.5,85.9
+STU1410,Female,20.0,18.0,80.1,63.5,5.2,6.0,Associate,Yes,No,Low,77.4,1.3,79.0
+STU1077,Male,18.0,14.0,85.0,51.8,4.8,3.0,High School,Yes,Yes,Low,82.1,6.0,67.9
+STU1869,Male,19.0,11.4,71.2,97.9,7.0,3.0,Associate,Yes,No,High,72.2,3.6,89.7
+STU1139,Female,15.0,17.5,77.7,75.7,8.3,3.0,High School,Yes,Yes,High,62.2,4.9,84.4
+STU1544,Female,18.0,19.1,63.8,46.2,9.1,2.0,High School,Yes,No,Medium,73.9,5.8,65.3
+STU1674,Female,15.0,13.7,89.4,72.4,5.0,6.0,PhD,Yes,Yes,High,97.0,5.1,96.3
+STU1921,Male,15.0,13.3,84.7,75.7,7.1,2.0,Associate,Yes,No,Medium,83.9,3.6,86.3
+STU1064,Female,19.0,6.2,93.8,,7.4,0.0,Master,Yes,No,Medium,73.5,3.2,78.2
+STU1142,Female,15.0,14.2,92.2,61.0,5.8,2.0,Associate,No,No,Medium,77.9,1.2,74.7
+STU1717,Female,15.0,21.1,94.1,83.1,7.8,5.0,Associate,Yes,No,Medium,88.1,4.0,96.8
+STU1377,,18.0,21.3,97.0,61.7,8.9,5.0,Master,Yes,Yes,Medium,92.5,3.4,85.4
+STU1364,Male,17.0,17.7,94.4,59.6,4.8,5.0,Master,Yes,No,Medium,89.6,5.4,90.5
+STU1140,Male,20.0,,87.6,75.4,5.3,1.0,Associate,Yes,Yes,High,96.3,4.4,82.2
+STU1885,Male,19.0,21.6,99.8,50.9,6.1,6.0,High School,No,Yes,Medium,100.0,4.1,81.6
+STU2042,Female,20.0,21.6,81.4,73.6,8.4,4.0,High School,yes,Yes,Medium,72.4,3.0,87.7
+STU1225,Male,17.0,18.0,74.3,70.5,4.4,1.0,Master,Yes,No,Medium,90.7,2.0,87.2
+STU1515,Male,17.0,11.5,80.7,70.6,5.3,2.0,Associate,Yes,No,,74.1,4.2,76.3
+STU1267,Male,20.0,22.5,82.5,50.2,7.2,5.0,Master,No,Yes,High,82.6,5.6,90.9
+STU2170,Male,15.0,22.6,52.0,76.6,8.0,4.0,Bachelor,Yes,Yes,High,57.7,4.0,85.0
+STU1487,Male,20.0,27.5,70.0,75.9,8.3,4.0,Associate,No,Yes,High,72.2,3.9,95.8
+STU1353,Female,,10.8,78.1,57.0,7.5,5.0,Associate,Yes,Yes,Medium,75.2,2.4,80.0
+STU2006,male,19.0,27.2,76.5,51.9,7.6,4.0,Associate,Yes,No,High,82.3,3.4,76.7
+STU1618,Male,20.0,21.5,71.4,79.8,7.9,3.0,Associate,Yes,Yes,High,77.3,5.0,93.7
+STU1668,Female,19.0,11.0,75.0,94.1,5.3,5.0,High School,No,Yes,High,76.4,,86.6
+STU1775,Male,19.0,18.0,88.5,78.0,6.9,3.0,Associate,Yes,No,Medium,84.5,4.4,87.3
+STU1554,Female,16.0,24.2,83.2,90.5,6.6,2.0,Associate,Yes,No,High,81.2,0.5,97.9
+STU1576,Female,16.0,1.0,93.2,77.7,7.0,4.0,Bachelor,Yes,Yes,Medium,,3.3,86.8
+STU1915,Female,16.0,16.0,96.2,66.0,7.9,4.0, bachelor ,Yes,No,High,97.7,3.9,91.5
+STU1466,Female,20.0,10.3,65.0,60.7,8.5,2.0,PhD,Yes,No,Medium,66.4,5.2,72.1
+STU1591,Female,15.0,19.0,94.4,80.8,7.0,3.0,Bachelor,Yes,Yes,Low,87.8,7.2,92.3
+STU1765,Female,17.0,12.1,88.1,67.3,8.8,3.0,High School,yes,No,Medium,74.2,2.4,77.3
+STU1635,Male,19.0,10.3,86.0,57.8,6.6,6.0,Associate,Yes,No,Medium,82.8,6.0,70.9
+STU1838,Female,19.0,23.5,100.0,50.9,7.3,0.0,Master,Yes,No,Medium,88.0,4.2,83.9
+STU1290,Male,16.0,16.3,67.0,49.6,7.3,1.0,Master,Yes,Yes,High,79.7,0.5,72.1
+STU1040,Female,19.0,9.0,100.0,83.6,7.1,5.0,Associate,Yes,Yes,High,92.6,4.2,92.7
+STU1031,Female,17.0,30.6,98.3,83.2,7.0,4.0,Bachelor,No,No,Medium,81.4,2.6,100.0
+STU1243,Male,19.0,21.4,84.8,46.1,7.5,0.0,Associate,No,Yes,High,78.5,2.9,81.0
+STU1429,Male,15.0,20.2,78.8,82.9,9.4,0.0,Bachelor,No,Yes,High,91.0,4.7,94.2
+STU1137,Female,19.0,22.8,76.3,53.9,7.0,0.0,High School,Yes,Yes,High,72.8,3.9,77.2
+STU2101,Male,17.0,28.4,87.4,70.0,5.9,0.0,High School,Yes,No,Medium,79.9,3.4,90.0
+STU1865,Male,18.0,29.9,66.5,58.8,7.2,2.0,PhD,No,No,Low,63.8,1.1,77.3
+STU1004,Female ,15.0,15.9,,99.0,8.0,2.0,High School,Yes,Yes,Medium,81.7,4.6,94.6
+STU1833,Male,19.0,25.7,76.5,83.1,7.0,4.0,Associate,No,Yes,Low,81.0,3.6,92.1
+STU1603,Female,20.0,22.7,70.1,62.0,9.2,6.0,Associate,No,No,Low,79.5,0.5,79.5
+STU2034,Female,16.0,12.2,83.3,72.3,8.7,4.0,Bachelor,Yes,Yes,Medium,77.4,,79.3
+STU1655,Female,17.0,21.4,83.3,68.5,8.9,3.0, bachelor ,Yes,No,High,76.9,4.1,86.1
+STU1844,Male,15.0,30.6,78.8,79.2,6.7,0.0,Bachelor,Yes,No,Low,72.3,4.4,93.3
+STU1784,Female,18.0,12.8,90.3,54.0,6.2,5.0,Bachelor,Yes,Yes,High,83.1,0.5,84.9
+STU2074,Female,17.0,14.9,85.8,69.3,6.7,5.0,Master,Yes,No,Low,72.0,5.5,74.7
+STU1443,Female,20.0,12.7,71.5,89.3,6.1,1.0,Associate,No,No,Medium,76.2,4.0,83.4
+STU2178,Male,15.0,,93.8,56.7,7.0,6.0,High School,Yes,Yes,High,93.7,4.0,81.6
+STU1436,Male,20.0,24.6,100.0,68.1,7.7,1.0,High School,Yes,No,Medium,78.7,3.8,92.9
+STU2169,Female,16.0,9.0,72.5,53.0,7.2,5.0,Associate,Yes,No,Medium,77.2,4.0,67.8
+STU1101,Female ,-2.0,26.2,94.2,65.0,9.0,5.0,Associate,No,No,High,88.5,5.4,88.7
+STU1773,Female,19.0,,82.9,67.0,7.8,0.0,PhD,Yes,No,Medium,61.4,2.5,81.7
+STU1495,Female,19.0,11.7,91.5,80.8,7.6,2.0,Bachelor,Yes,No,Low,76.4,,86.4
+STU2028,Male,19.0,23.2,86.6,92.2,5.7,5.0,Master,Yes,No,Medium,77.4,3.8,97.9
+STU1807,Female,19.0,17.4,82.9,58.7,7.3,3.0,Bachelor,Yes,Yes,High,72.2,2.9,85.1
+STU2142,Female,18.0,16.9,80.0,75.0,5.8,2.0,Bachelor,Yes,No,High,74.1,0.5,90.0
+STU1846,Female,19.0,25.6,80.0,93.4,7.2,5.0,Associate,Yes,No,Medium,81.3,4.1,100.0
+STU1987,Male,18.0,9.4,,66.3,6.4,1.0,Master,Yes,Yes,Medium,76.9,5.3,72.9
+STU1228,Female,16.0,17.8,75.9,69.6,,5.0,Bachelor,Yes,Yes,High,90.6,2.6,92.8
+STU2051,Female,15.0,13.6,93.3,76.2,6.4,4.0,High School,Yes,Yes,High,69.3,4.5,83.5
+STU1672,Female,16.0,12.5,88.4,56.7,7.3,4.0,Bachelor,Yes,No,High,94.4,4.3,78.2
+STU1859,Male,20.0,22.7,95.5,95.5,5.4,0.0,Bachelor,Yes,Yes,High,83.1,4.0,100.0
+STU1925,Male,17.0,4.7,100.0,52.8,7.9,3.0,Associate,Yes,No,Medium,92.3,5.7,69.1
+STU1067,Female,15.0,14.6,75.3,58.7,,6.0,Master,Yes,No,Medium,80.9,2.8,77.3
+STU1068,Male,17.0,5.0,83.4,60.7,8.2,6.0,High School,Yes,Yes,Medium,76.0,3.5,72.7
+STU1817,female,18.0,21.4,92.5,72.5,5.8,6.0,High School,No,No,Medium,90.8,3.1,87.5
+STU1212,Female,20.0,,72.5,92.6,8.0,2.0,High School,Yes,Yes,High,76.7,7.0,92.6
+STU1013,Female,15.0,17.2,92.5,67.0,9.2,2.0,Bachelor,Yes,No,Medium,76.6,1.8,86.4
+STU1494,Male,15.0,17.1,86.6,65.2,9.7,6.0,High School,Yes,No,High,83.7,6.5,77.9
+STU2165,Male,16.0,19.1,80.2,89.3,7.2,2.0,High School,Yes,No,Medium,74.0,3.0,94.3
+STU1300,Female,15.0,20.0,87.5,66.2,8.5,2.0,Bachelor,Yes,Yes,Medium,83.1,3.1,90.0
+STU1411,Female,18.0,21.7,74.3,40.9,7.4,2.0,Master,Yes,Yes,Low,71.7,5.9,68.3
+STU1757,Male,18.0,16.3,85.6,54.6,7.7,1.0,High School,No,No,Medium,83.1,0.7,76.3
+STU2075,Female,16.0,22.5,79.1,50.0,6.1,0.0,Associate,No,Yes,Medium,94.0,4.7,77.0
+STU1696,Female,17.0,26.1,66.0,58.5,8.8,4.0,Associate,Yes,No,Medium,58.5,6.0,75.5
+STU2151,Male,20.0,13.2,90.2,74.5,6.8,2.0,Bachelor,Yes,Yes,Low,70.7,,84.2
+STU1724,Female,16.0,13.2,90.4,70.9,4.7,5.0,High School,Yes,No,High,76.4,6.9,81.6
+STU2016,Male,18.0,11.3,69.3,84.1,7.7,6.0,Associate,Yes,No,Medium,87.0,1.6,88.9
+STU1528,Female,15.0,22.9,67.3,62.6,5.9,4.0,Associate,Yes,Yes,High,74.4,2.2,81.8
+STU1600,Female,17.0,2.7,79.9,52.7,6.7,5.0,High School,Yes,Yes,Medium,87.5,3.1,72.1
+STU2120,Female,19.0,13.0,74.6,50.2,8.6,2.0,Master,Yes,No,Medium,95.6,1.4,74.2
+STU1567,Female,18.0,13.9,88.3,64.0,6.1,6.0,High School,Yes,Yes,Medium,76.5,3.7,84.6
+STU1731,Male,17.0,12.8,97.4,68.0,8.8,4.0,Associate,No,No,Low,96.2,0.6,83.3
+STU1274,Female,18.0,13.7,,74.8,7.1,1.0,Associate,Yes,No,Low,65.7,0.5,80.7
+STU1967,Female,15.0,,68.1,60.1,9.0,0.0,Bachelor,Yes,Yes,Low,80.4,4.4,66.5
+STU1238,Female,19.0,11.9,77.4,57.4,7.1,5.0,Bachelor,Yes,No,Low,87.3,3.2,77.0
+STU1406,female,18.0,14.2,80.0,60.1,7.0,1.0,Bachelor,No,No,Low,93.8,4.5,74.0
+STU1003,Female,20.0,16.7,88.3,80.2,6.2,2.0,High School,Yes,No,High,,0.8,93.2
+STU1007,Female,17.0,7.6,,54.0,7.6,6.0,Bachelor,Yes,No,Medium,59.1,2.6,67.5
+STU1312,Male,20.0,10.3,,56.3,6.1,2.0,Master,Yes,No,Low,91.4,4.3,85.2
+STU2091,Male,17.0,21.3,79.2,88.8,7.8,6.0,Associate,No,Yes,High,94.2,4.8,97.9
+STU1452,Female,16.0,20.2,70.3,55.1,8.1,4.0,Bachelor,Yes,No,Low,66.7,4.8,73.4
+STU1722,Male,19.0,21.3,96.1,62.3,7.2,0.0,High School,Yes,No,Medium,94.6,3.2,89.6
+STU1216,Female,16.0,8.9,89.9,60.2,7.0,2.0,High School,Yes,Yes,Low,92.5,2.6,79.7
+STU2086,Female,19.0,13.9,78.5,64.2,9.3,6.0,Bachelor,Yes,No,Low,62.7,7.5,68.9
+STU1028,Male,20.0,23.3,73.3,59.1,7.1,1.0,High School,Yes,No,Medium,74.9,5.5,
+STU2158,Male,20.0,16.5,84.1,84.2,,,Associate,Yes,Yes,Medium,69.4,1.7,90.3
+STU1362,Male,19.0,12.6,78.4,88.9,7.7,3.0,High School,Yes,No,High,88.5,5.0,86.7
+STU1823,Male,19.0,19.6,84.8,68.7,6.2,1.0, bachelor ,Yes,No,High,77.4,5.7,87.6
+STU1781,Male,17.0,18.7,86.9,65.5,6.4,5.0,High School,Yes,No,High,93.6,5.9,90.3
+STU1629,Female,20.0,2.9,66.6,92.1,6.8,0.0,Bachelor,Yes,No,High,66.3,2.8,78.8
+STU1454,Male,20.0,29.7,81.4,84.3,7.2,6.0,High School,Yes,Yes,Low,79.4,1.5,100.0
+STU1739,Male,16.0,11.7,65.0,61.2,7.6,6.0,Bachelor,Yes,No,Medium,81.4,4.1,83.7
+STU1536,Male,18.0,17.4,82.7,70.9,7.8,2.0,Bachelor,Yes,No,Low,77.9,3.9,81.8
+STU2050,Male,17.0,19.9,73.3,75.6,6.9,,Bachelor,Yes,No,Medium,72.3,3.9,87.0
+STU1399,Male,17.0,17.7,87.9,61.3,6.9,5.0,Bachelor,Yes,No,Low,81.7,0.8,85.8
+STU1257,Female,20.0,14.9,89.8,63.5,7.9,5.0,Bachelor,No,No,Low,83.5,1.3,85.5
+STU1292,Male,20.0,20.1,93.8,63.6,6.4,0.0,Associate,Yes,No,Medium,100.0,1.7,87.7
+STU1026,Male,20.0,12.4,95.5,,7.4,4.0,Associate,Yes,No,Low,100.0,4.4,77.2
+STU1337,Male,15.0,18.9,85.0,60.6,7.4,2.0,Associate,Yes,Yes,Medium,78.2,3.7,80.1
+STU1585,Female,19.0,18.2,71.0,64.0,8.2,5.0,High School,Yes,No,High,83.9,0.8,84.6
+STU1048,Male,,23.4,57.5,55.8,7.0,5.0,Master,No,No,Medium,59.5,2.2,76.5
+STU1319,Male,18.0,10.3,75.2,87.1,7.2,0.0,High School,Yes,Yes,Medium,82.2,1.9,83.8
+STU1107,Male,16.0,19.1,83.4,56.5,6.3,0.0,High School,No,No,Medium,89.0,0.6,76.8
+STU1799,Female,19.0,20.7,79.3,65.3,7.4,5.0,High School,No,No,High,71.9,1.1,80.9
+STU1056,Female,17.0,1.4,85.5,73.8,6.3,1.0,Master,Yes,Yes,Low,88.2,3.7,74.2
+STU1523,Male,18.0,23.7,91.1,64.2,8.5,6.0,High School,Yes,No,Medium,93.1,5.0,91.2
+STU1214,Female,17.0,8.6,85.8,64.0,7.7,2.0,Associate,Yes,No,Medium,85.7,5.5,78.0
+STU1121,Female,18.0,9.6,66.4,82.0,6.7,0.0,Associate,Yes,Yes,Medium,64.5,1.4,82.0
+STU1918,Male,16.0,25.5,78.2,73.2,8.1,3.0,Bachelor,Yes,No,Medium,75.3,2.9,95.9
+STU2068,Female,20.0,23.3,74.3,78.9,5.2,5.0,PhD,Yes,No,High,68.1,1.7,96.6
+STU2118,Female,18.0,,71.8,47.7,7.6,4.0,High School,Yes,No,High,77.5,3.4,67.5
+STU1073,Female,15.0,13.8,100.0,76.2,8.2,4.0,Bachelor,n,No,High,79.1,3.1,93.8
+STU1948,Female,15.0,15.0,83.1,83.7,7.8,1.0,Bachelor,yes,Yes,Low,61.4,7.1,82.2
+STU1747,Male,20.0,20.1,90.3,59.0,7.1,0.0,Bachelor,Yes,No,Low,68.7,2.9,75.1
+STU1716,Male,19.0,10.5,71.8,69.8,6.8,1.0,Bachelor,Yes,No,Medium,80.3,4.6,77.0
+STU1558,Female,20.0,19.3,87.7,69.4,4.9,1.0,High School,Yes,Yes,High,94.8,4.4,89.7
+STU2082,Female,15.0,18.2,95.8,83.7,7.7,5.0,Associate,Yes,No,Medium,82.5,3.8,96.3
+STU2046,Male,17.0,,81.2,70.2,7.1,1.0,Associate,Yes,Yes,High,68.1,4.4,82.4
+STU1553,Male,17.0,4.2,90.9,61.8,7.4,3.0,High School,Yes,No,High,85.0,3.9,72.8
+STU1562,Male,19.0,22.5,98.3,72.3,6.6,0.0,Bachelor,Yes,Yes,Medium,80.7,2.4,95.6
+STU1425,Female,20.0,21.0,81.6,67.7,6.6,4.0,Master,No,Yes,High,74.6,2.6,93.7
+STU2014,Female,,11.2,85.7,58.2,7.6,0.0,Associate,Yes,Yes,Medium,83.6,3.9,74.5
+STU1326,Female,17.0,23.7,69.6,80.1,8.0,,High School,Yes,No,High,83.1,3.6,93.2
+STU1924,Female,15.0,,70.9,80.5,6.8,1.0,Bachelor,Yes,No,Medium,77.7,3.5,86.7
+STU1317,male,20.0,11.8,60.8,90.9,5.8,6.0,Associate,Yes,Yes,Medium,61.3,2.2,89.7
+STU1804,Female,16.0,23.6,87.4,77.6,5.8,2.0,Master,Yes,No,Medium,75.8,5.3,89.4
+STU2163,Female,19.0,14.4,56.5,58.2,6.7,4.0,Bachelor,Yes,No,High,63.2,4.6,66.4
+STU1529,Female,15.0,9.2,88.1,92.4,7.4,6.0,High School,Yes,No,Low,78.5,3.2,92.9
+STU1837,Female,16.0,26.9,89.3,52.2,8.9,3.0,Associate,Yes,Yes,High,73.3,5.1,82.1
+STU1715,Female,18.0,,74.8,77.3,8.6,4.0,Associate,No,No,Low,54.3,1.1,84.8
+STU1901,Male,17.0,25.6,83.8,73.7,4.1,0.0,High School,Yes,No,Low,78.1,5.2,79.0
+STU1061,Female,16.0,6.6,74.2,96.9,6.1,0.0,High School,Yes,No,Medium,80.9,5.7,77.2
+STU1723,,16.0,21.6,89.3,,6.5,4.0,Associate,Yes,No,Medium,71.5,2.9,88.7
+STU1093,Male,15.0,14.9,78.2,59.4,6.9,5.0,High School,Yes,Yes,High,92.1,2.6,78.8
+STU1858,Female,17.0,19.4,81.3,67.8,6.7,1.0,,Yes,Yes,Medium,74.1,3.7,86.4
+STU1619,Male,16.0,10.5,100.0,77.8,8.7,3.0,High School,Yes,Yes,Medium,87.4,3.9,85.5
+STU1352,Male,15.0,3.1,71.9,51.1,7.0,2.0,High School,Yes,No,Low,62.0,2.1,65.5
+STU1933, Male ,16.0,19.3,80.0,81.9,7.2,1.0,High School,Yes,No,High,77.2,4.0,83.9
+STU1281,Male,16.0,9.6,73.7,67.6,8.1,5.0,Bachelor,yes,No,High,71.7,0.9,78.2
+STU1421,Female,16.0,22.3,82.7,56.4,8.5,2.0,,Yes,No,Medium,75.3,3.4,75.0
+STU2115,Female,16.0,23.3,86.2,63.5,6.0,1.0,Associate,Yes,Yes,Medium,79.2,1.9,87.7
+STU1360,Female,15.0,15.9,50.4,75.7,7.4,4.0,High School,Yes,Yes,High,71.4,4.6,81.8
+STU1423,Male,19.0,17.3,79.0,78.2,6.0,5.0,Master,Yes,No,High,72.3,5.0,92.6
+STU1679,Male,16.0,6.3,100.0,75.0,5.0,2.0,Bachelor,Yes,Yes,Low,93.3,2.5,82.3
+STU1527,Female,20.0,1.7,83.2,61.0,8.2,5.0,Associate,Yes,Yes,Medium,71.3,1.4,77.3
+STU1478,Female,20.0,,81.2,76.8,7.6,2.0, associate ,No,No,Low,80.4,3.9,82.9
+STU2095,Female,19.0,18.4,92.3,68.9,9.0,1.0,Associate,Yes,No,Low,98.4,4.1,86.2
+STU1183,Female,20.0,19.2,93.1,67.5,7.2,3.0,High School,Yes,No,High,90.5,,87.2
+STU2092,Female ,15.0,21.2,74.5,46.5,8.3,4.0,Bachelor,Yes,No,Medium,72.7,2.8,75.9
+STU1433,Female,19.0,11.9,63.3,46.5,5.0,4.0,PhD,Yes,Yes,High,66.5,1.9,67.9
+STU1111,Male,20.0,14.9,94.2,47.9,6.7,0.0,High School,Yes,Yes,Medium,85.2,4.9,69.7
+STU1371,Female,20.0,11.5,57.7,66.4,8.3,3.0,PhD,Yes,Yes,Medium,66.3,4.5,84.1
+STU1240,Male,17.0,18.0,91.6,84.1,6.4,0.0,High School,Yes,Yes,,77.8,,93.4
+STU1709,Male,15.0,10.6,91.9,58.1,7.0,5.0,Master,Yes,Yes,Low,86.9,4.7,75.7
+STU1630,Female,17.0,17.4,92.8,81.7,7.6,6.0,Bachelor,No,Yes,Low,77.7,4.5,
+STU1594,Female,17.0,19.1,79.2,91.8,8.3,4.0,Associate,Yes,Yes,Medium,90.8,1.6,100.0
+STU1486,Male,17.0,24.5,72.8,74.2,8.2,2.0, high school ,Yes,Yes,Low,70.5,3.5,77.4
+STU1701,Male,16.0,12.9,98.9,70.2,6.9,6.0,High School,Yes,Yes,Low,85.4,4.4,81.9
+STU1262,Female,17.0,11.5,71.4,75.5,6.7,0.0,High School,Yes,No,High,72.0,4.5,78.2
+STU1480,Male,20.0,13.7,81.7,28.5,5.0,0.0,High School,Yes,Yes,Low,81.2,3.3,57.6
+STU1650,Male,19.0,19.6,79.6,59.5,7.1,1.0,High School,Yes,No,High,86.9,2.5,80.1
+STU1340,Female,15.0,22.5,72.3,72.3,6.8,4.0,Bachelor,Yes,No,Medium,63.1,3.8,86.6
+STU1669,Male,16.0,9.3,60.2,61.8,5.7,5.0,High School,Yes,Yes,Medium,67.8,4.4,69.7
+STU1552,Male,15.0,13.1,79.4,63.6,7.5,4.0,High School,Yes,No,High,65.1,7.5,
+STU1459,Female,15.0,16.6,67.3,70.3,7.2,1.0,Master,Yes,No,Low,61.3,3.7,75.8
+STU1184,Male,17.0,11.7,96.2,52.8,6.8,,High School,Yes,No,High,68.1,4.1,76.1
+STU1138,Male,20.0,18.3,,60.7,7.3,5.0,Master,No,No,High,84.3,2.5,85.2
+STU2161,Male,19.0,17.4,81.1,84.2,5.8,2.0,PhD,Yes,No,High,87.2,2.0,99.0
+STU1707,Female,19.0,17.1,76.7,68.7,6.9,3.0,High School,Yes,No,High,73.0,2.8,86.7
+STU1582,Female,20.0,24.5,83.0,95.0,7.6,5.0,Bachelor,Yes,Yes,Medium,73.9,4.8,100.0
+STU1081,Female,17.0,16.5,100.0,56.2,8.6,6.0, master ,yes,No,Medium,77.8,2.5,89.4
+STU1769,Male,18.0,30.2,100.0,86.4,6.3,3.0,High School,No,Yes,Low,86.9,3.0,100.0
+STU1870,Male,20.0,24.2,71.6,71.1,5.8,2.0,PhD,No,Yes,High,79.3,3.5,88.0
+STU1762,Male,20.0,25.0,62.1,60.0,7.9,5.0,Bachelor,Yes,Yes,Medium,67.5,2.4,84.7
+STU1030,Female,20.0,27.1,61.7,85.2,6.2,4.0,Bachelor,Yes,No,Low,70.3,2.9,93.1
+STU1542,Female,19.0,5.1,75.8,60.6,6.4,6.0,Bachelor,Yes,Yes,High,65.2,0.5,83.4
+STU1166,Male,16.0,9.5,63.9,76.5,5.8,0.0,High School,Yes,Yes,High,95.6,5.3,79.3
+STU1249,Male,18.0,21.3,73.1,58.5,6.6,2.0,Bachelor,yes,Yes,Low,70.7,2.0,82.6
+STU1308,Female,20.0,17.2,93.7,54.3,8.2,5.0,High School,Yes,No,High,73.1,3.0,85.5
+STU1448,Female,16.0,18.6,78.0,69.9,5.3,6.0,Bachelor,Yes,Yes,Medium,90.4,3.2,94.7
+STU1347,Female,19.0,14.9,93.1,75.1,8.6,4.0,Bachelor,yes,No,Medium,82.4,6.6,83.2
+STU1335,Male,20.0,27.2,72.2,80.3,8.5,4.0,High School,Yes,No,,63.3,3.3,91.4
+STU1286,Male,15.0,20.6,83.0,54.7,7.6,6.0,PhD,Yes,Yes,Medium,,1.3,91.7
+STU1950,Male,20.0,26.2,68.8,79.6,,2.0,Bachelor,Yes,No,Medium,65.5,4.6,85.3
+STU1098,Male,20.0,,78.9,69.6,7.3,5.0,Master,No,Yes,Medium,81.0,2.9,78.0
+STU1468,Female,20.0,17.6,81.9,94.0,6.6,1.0,Master,Yes,No,Medium,73.1,3.4,98.5
+STU2037,Male,17.0,22.0,90.1,68.9,5.8,,,Yes,No,Medium,96.2,3.7,96.5
+STU1913,Female,18.0,12.9,78.5,57.9,5.8,5.0,Associate,No,Yes,Medium,74.3,2.7,79.7
+STU1756,Male,17.0,17.8,77.1,49.3,6.8,6.0,High School,Yes,No,Medium,82.9,4.0,76.5
+STU1945,Male,15.0,25.4,73.5,81.1,8.3,1.0,High School,Yes,No,Medium,88.3,6.5,87.1
+STU1614,Female,20.0,25.7,73.6,80.7,8.2,5.0,,No,Yes,Low,75.7,4.2,92.5
+STU1802,Male,20.0,23.2,80.4,67.7,5.7,6.0,Bachelor,Yes,No,Medium,67.8,4.0,87.4
+STU1758,Female,18.0,15.9,80.1,69.4,5.5,3.0,Bachelor,Yes,Yes,Medium,78.2,1.4,82.4
+STU1689,Female,16.0,24.9,100.0,79.7,7.1,1.0,High School,Yes,Yes,High,92.2,4.3,100.0
+STU1066,F,18.0,18.2,81.6,75.1,7.3,0.0,Master,No,No,Medium,80.5,3.6,86.7
+STU1794,Male,19.0,15.2,81.4,62.7,6.4,6.0,High School,Yes,No,High,84.1,4.3,76.7
+STU1744,Male,17.0,13.6,98.4,52.2,5.2,4.0,High School,Yes,No,Medium,95.6,2.8,75.4
+STU1568,Male,,23.7,66.9,72.0,6.8,4.0,High School,Yes,No,Medium,67.5,2.0,90.4
+STU2084,Female,16.0,12.6,85.3,79.8,7.4,5.0,Associate,Yes,Yes,Medium,68.5,5.1,86.5
+STU2099,Female,20.0,15.8,78.5,73.1,6.6,0.0,Associate,Yes,No,,77.1,4.1,80.3
+STU1303,Female,15.0,13.5,75.7,91.6,7.2,0.0,Master,Yes,No,Medium,69.3,3.7,89.0
+STU1255,Male,15.0,13.0,88.3,85.1,7.7,2.0,Bachelor,Yes,No,High,100.0,4.0,93.9
+STU1959,Female,16.0,17.4,69.4,88.5,6.7,6.0,High School,Yes,No,Medium,75.7,2.5,86.7
+STU2024,Female,20.0,18.9,69.9,67.5,6.4,2.0,PhD,Yes,Yes,,96.9,4.3,81.9
+STU1313,Male,20.0,18.3,93.5,52.9,8.1,0.0,Bachelor,Yes,No,,81.1,,78.3
+STU1530,Male,16.0,18.6,74.5,32.0,9.5,0.0,Master,Yes,No,Low,65.0,1.8,63.4
+STU1222,Male,17.0,11.1,73.6,74.5,5.9,2.0,PhD,Yes,Yes,Medium,72.7,4.8,80.4
+STU1389,Male,17.0,14.9,89.1,76.9,6.8,5.0,Master,Yes,No,High,82.2,5.2,89.0
+STU1236,Female,15.0,14.8,79.4,49.8,5.8,5.0,Master,No,Yes,Medium,98.1,2.9,76.4
+STU1810,Female,18.0,11.1,90.8,78.3,9.3,3.0,High School,Yes,No,High,90.7,5.2,89.6
+STU1483,Female,19.0,13.8,76.1,76.0,6.9,5.0,Bachelor,yes,Yes,High,74.9,,83.0
+STU1713,Female,16.0,15.7,,64.2,5.5,6.0,High School,Yes,No,Low,80.1,3.8,77.5
+STU1306,Male,18.0,20.6,90.1,55.5,5.3,3.0,Bachelor,Yes,Yes,Low,82.9,3.7,79.1
+STU2111,Male,16.0,,93.1,54.2,7.8,1.0,Bachelor,Yes,No,Medium,92.7,5.8,80.4
+STU2090,Male,17.0,7.4,93.6,98.6,,1.0,Bachelor,Yes,Yes,Medium,79.9,5.9,92.4
+STU1772,Female,17.0,13.1,74.1,62.9,6.1,5.0,Master,Yes,No,High,77.4,6.1,77.0
+STU1917,M,15.0,10.6,79.6,75.8,6.6,2.0,Bachelor,Yes,Yes,Medium,68.0,6.4,85.7
+STU2139,Male,15.0,8.7,80.3,75.2,7.9,1.0,Associate,Yes,No,High,92.4,2.0,83.9
+STU1250,male,19.0,4.8,100.0,72.0,7.1,2.0,PhD,Yes,No,High,90.6,3.2,86.2
+STU1760,Male,20.0,17.2,82.1,82.2,7.1,5.0,High School,Yes,Yes,High,82.0,5.3,90.3
+STU1595,Male,16.0,24.3,97.2,71.4,8.3,4.0,High School,Yes,No,Low,88.4,5.5,92.0
+STU1072,Male,18.0,13.0,75.0,84.2,7.3,4.0,Associate,No,No,High,78.8,3.3,82.5
+STU1095,Male,19.0,21.3,89.9,71.1,7.2,2.0,Bachelor,Yes,Yes,High,85.7,2.1,91.8
+STU1546,Male,20.0,20.4,100.0,57.9,7.6,1.0,Master,Yes,Yes,High,97.2,4.4,90.7
+STU1034,Male,16.0,9.2,100.0,61.3,6.2,0.0, associate ,Yes,No,High,89.6,2.0,75.4
+STU1862,Female,16.0,18.4,92.7,69.7,8.4,6.0,High School,Yes,Yes,Medium,87.3,2.5,92.8
+STU1579,Female,20.0,13.4,94.4,82.0,7.8,0.0,High School,Yes,Yes,High,85.7,2.6,89.7
+STU1449,Male,19.0,16.8,50.9,74.9,6.7,6.0, high school ,Yes,Yes,Medium,56.0,2.8,78.5
+STU1446,Female,20.0,14.6,91.5,94.2,7.4,4.0,Master,Yes,No,Medium,81.1,7.4,94.4
+STU1260,Female,20.0,17.7,71.9,57.9,7.5,0.0,PhD,Yes,Yes,High,58.4,4.8,72.6
+STU1205,Male,17.0,14.0,96.0,48.8,6.5,2.0,High School,Yes,Yes,Low,79.7,4.6,66.0
+STU1573,Male,15.0,14.6,82.2,57.2,5.4,5.0,Master,Yes,No,Low,81.0,0.9,77.9
+STU1824,Female,15.0,6.1,73.5,59.5,7.2,4.0,PhD,Yes,Yes,Medium,86.3,3.3,76.8
+STU1586,F,15.0,25.0,78.8,77.5,7.7,5.0,Bachelor,No,No,Medium,70.0,2.5,87.9
+STU1366,Male,18.0,17.3,80.0,51.9,4.0,1.0,Bachelor,Yes,Yes,Medium,55.1,3.5,67.1
+STU1812,M,20.0,20.3,87.2,74.2,9.3,6.0,Bachelor,Yes,No,Low,74.9,2.6,87.4
+STU1078,Female,,17.1,66.8,67.0,6.9,3.0,High School,Yes,No,Low,48.6,3.8,70.1
+STU1085,Male,18.0,4.3,100.0,78.2,7.3,5.0,High School,Yes,No,Medium,84.7,4.6,82.6
+STU1539,Male,19.0,21.4,78.2,75.2,6.6,5.0,Master,Yes,No,Low,80.7,4.8,91.3
+STU1083,Female,15.0,22.5,97.9,76.8,7.0,0.0,High School,Yes,No,Medium,83.5,2.1,96.8
+STU1458,Male,20.0,5.7,87.6,77.6,7.2,2.0,Bachelor,Yes,Yes,Medium,88.2,4.6,84.0
+STU2138,Male,17.0,9.8,70.9,83.6,6.8,2.0,Bachelor,Yes,Yes,Medium,61.3,3.1,82.8
+STU1615,Male,15.0,15.3,82.5,63.4,6.6,4.0,Associate,Yes,No,Low,80.6,3.6,75.0
+STU1491,Female,16.0,15.9,79.0,37.1,6.8,, bachelor ,Yes,Yes,Medium,76.5,1.7,64.4
+STU2076,Male,18.0,21.9,77.9,91.8,7.7,6.0,Associate,No,No,High,84.0,1.1,99.7
+STU1737,Male,16.0,9.1,74.6,62.1,7.7,2.0,Associate,No,No,Medium,72.1,3.4,
+STU1437,Male,20.0,20.4,91.0,71.0,7.0,5.0,Master,Yes,No,,80.9,3.3,92.1
+STU1555,Male,17.0,16.6,65.8,61.7,5.5,6.0, bachelor ,No,Yes,Medium,87.4,4.2,72.3
+STU2080,Male,19.0,27.2,69.1,44.5,7.4,5.0,High School,No,No,Medium,72.7,2.9,72.0
+STU2062,Female,19.0,12.9,74.9,70.0,8.1,,Master,Yes,Yes,Medium,70.1,5.0,88.0
+STU1351,Female,15.0,16.8,100.0,81.0,6.9,2.0,Master,Yes,Yes,High,81.6,3.1,100.0
+STU1197,Female,19.0,,94.1,63.7,6.8,0.0,High School,yes,Yes,High,95.3,3.4,84.3
+STU1465,Female,18.0,10.7,64.3,60.9,7.0,0.0,Bachelor,No,No,Low,74.4,3.1,65.5
+STU1589,Male,18.0,18.8,81.5,87.8,6.7,4.0,Associate,Yes,Yes,Medium,87.1,2.0,100.0
+STU1006,Female,15.0,15.2,82.0,59.7,6.3,5.0,Bachelor,Yes,Yes,Medium,74.5,4.6,80.6
+STU1311,Male,19.0,22.7,95.9,63.7,6.5,,Bachelor,Yes,Yes,High,100.0,3.8,86.4
+STU1662,Female,15.0,23.5,87.6,55.8,7.7,5.0,High School,Yes,No,Medium,84.4,3.4,84.0
+STU1405,Female,16.0,31.0,89.4,57.8,7.4,4.0,Master,Yes,No,Medium,100.0,4.9,96.3
+STU1411,Female,18.0,21.7,74.3,40.9,7.4,2.0,Master,Yes,Yes,Low,71.7,5.9,68.3
+STU2044,Female,20.0,22.5,,,7.6,0.0,Associate,Yes,No,High,74.6,3.9,75.6
+STU2058,Male,20.0,18.9,79.2,47.3,7.3,0.0,Master,Yes,No,High,93.2,5.2,80.1
+STU1105,Female,17.0,16.9,77.9,81.1,7.3,6.0,,Yes,No,Medium,79.5,3.6,94.3
+STU1537,F,18.0,15.3,77.7,81.4,8.2,0.0,Associate,Yes,No,Medium,91.2,2.1,89.3
+STU1606,Female,18.0,18.1,74.8,73.6,7.2,4.0,High School,No,No,Low,79.3,4.9,75.9
+STU1063,Female,15.0,22.8,81.6,46.6,7.6,0.0,Bachelor,Yes,Yes,Medium,79.1,3.8,83.0
+STU1282,Male,17.0,23.9,77.9,68.1,7.4,0.0,High School,Yes,No,Low,69.1,4.6,78.4
+STU2056,Female,17.0,19.6,87.9,63.5,7.1,5.0,Associate,Yes,No,High,85.5,1.5,93.6
+STU1239,Male,20.0,19.5,86.3,64.0,6.0,3.0,High School,Yes,No,Low,84.5,,73.9
+STU1224,Female,18.0,16.8,89.7,74.4,6.7,0.0,Bachelor,Yes,Yes,Medium,80.9,3.7,84.7
+STU1146,Male,15.0,12.7,71.6,57.0,6.4,6.0,High School,Yes,No,Medium,70.0,0.5,68.3
+STU2119,Male,17.0,95.0,70.9,66.8,9.3,5.0,Master,Yes,No,High,78.1,3.1,77.7
+STU1374,Male,16.0,18.1,100.0,75.2,6.5,4.0,High School,Yes,No,Medium,89.8,2.2,88.8
+STU1119,,15.0,3.9,82.2,66.5,8.3,4.0,,Yes,Yes,Low,79.0,5.3,72.3
+STU1803,Female,15.0,13.1,78.8,85.9,5.9,3.0,Master,Yes,Yes,Medium,70.5,2.5,92.4
+STU1251,Female,20.0,17.8,79.0,63.6,8.6,2.0,Bachelor,Yes,Yes,High,88.4,5.7,88.2
+STU2157,Male,16.0,23.6,,81.1,7.2,0.0,Master,No,Yes,Medium,68.8,7.2,85.2
+STU1010,Male,16.0,8.0,100.0,77.4,7.1,1.0,Master,Yes,Yes,Medium,91.8,3.6,89.2
+STU1450,Female,16.0,19.5,74.9,57.7,7.0,6.0,High School,Yes,No,Medium,77.0,0.5,77.9
+STU1874,Male,15.0,13.1,86.3,61.0,8.8,1.0,PhD,Yes,No,Medium,96.9,1.5,82.5
+STU1390,Female,20.0,16.9,87.1,73.5,4.9,5.0,Bachelor,Yes,No,High,94.1,3.0,92.1
+STU1966,Male,19.0,16.1,76.4,84.8,6.9,2.0,PhD,Yes,No,Medium,76.2,4.7,92.3
+STU1461,Female,18.0,13.6,78.7,86.8,6.4,5.0,Associate,Yes,Yes,Low,90.7,4.2,90.5
+STU2147,F,20.0,4.8,,,6.7,,Master,Yes,Yes,Low,80.6,4.2,85.6
+STU1145,Male,15.0,13.0,71.3,79.5,8.4,5.0,High School,Yes,No,Low,71.4,3.5,77.5
+STU1502,Female,20.0,30.1,87.7,47.0,6.9,2.0,High School,Yes,Yes,Medium,79.6,2.0,81.1
+STU2108,Male,16.0,19.6,145.0,89.1,6.3,3.0,,No,Yes,Medium,75.7,5.9,90.4
+STU1540,Female,16.0,20.3,77.2,62.7,5.9,6.0,Bachelor,Yes,No,High,68.3,3.7,84.6
+STU1178,Female,17.0,20.3,76.6,60.9,8.3,0.0,PhD,No,No,High,66.2,5.1,83.3
+STU2159,Male,19.0,18.4,86.8,71.9,8.6,2.0,Associate,Yes,Yes,Medium,77.4,3.2,83.3
+STU2051,Female,15.0,13.6,93.3,76.2,6.4,4.0,High School,Yes,Yes,High,69.3,4.5,83.5
+STU1584,M,16.0,21.6,,35.4,8.1,5.0,Bachelor,No,Yes,High,81.4,3.2,74.0
+STU1731,Male,17.0,12.8,97.4,68.0,8.8,4.0,Associate,No,No,Low,96.2,0.6,83.3
+STU1008,Female,16.0,13.3,86.1,77.5,6.3,,Bachelor,Yes,Yes,Medium,84.7,3.5,90.2
+STU1574,Female,17.0,13.5,76.3,48.1,6.4,3.0,High School,Yes,Yes,Medium,86.6,1.1,74.5
+STU1843,Female,19.0,19.4,96.9,84.3,6.2,1.0,PhD,Yes,No,Low,100.0,5.7,95.5
+STU1358,Female,19.0,22.8,76.4,71.4,6.5,4.0,High School,Yes,No,Medium,70.2,2.8,80.8
+STU1330,Male,20.0,13.4,94.6,86.7,6.8,5.0,Associate,Yes,No,High,93.8,,100.0
+STU1705,Male,,22.9,73.2,28.0,,5.0,Associate,Yes,Yes,Medium,63.8,3.5,66.2
+STU1830,Male,20.0,3.5,76.4,46.7,8.1,6.0,High School,Yes,No,High,75.7,0.8,66.3
+STU1259,Male,18.0,14.7,85.9,74.8,5.4,6.0,Master,Yes,Yes,High,79.2,2.4,88.8
+STU1891,Male,17.0,22.3,69.9,77.6,6.6,3.0, master ,Yes,No,Medium,78.0,4.6,86.1
+STU1834,Female,16.0,18.7,63.7,65.4,6.6,1.0,High School,Yes,No,Medium,60.3,5.3,71.6
+STU2167,Female,15.0,12.4,98.3,90.0,8.7,1.0,Bachelor,Yes,Yes,High,92.7,4.3,100.0
+STU1905,Female,18.0,10.4,78.5,69.1,5.0,3.0,Bachelor,Yes,Yes,High,82.9,0.5,87.2
+STU1526,Male,15.0,20.7,78.1,64.3,6.5,2.0,Bachelor,Yes,No,Medium,69.4,1.0,90.8
+STU1814,Female,17.0,19.5,82.5,41.9,6.1,6.0,Associate,Yes,No,High,73.3,3.9,69.8
+STU1732,Male,17.0,5.1,84.7,77.8,7.2,6.0,High School,Yes,No,Low,79.5,3.2,73.0
+STU2032,Female,18.0,21.2,82.8,60.4,8.1,3.0,Master,Yes,Yes,Low,78.3,5.1,82.3
+STU2141,Male,15.0,26.0,75.5,66.3,6.7,0.0,Bachelor,Yes,No,Medium,78.0,2.6,87.9
+STU1441,Female,19.0,5.9,84.0,72.5,7.5,6.0,High School,No,Yes,Medium,69.8,4.0,82.0
+STU1532,Female,18.0,23.2,,99.0,6.1,0.0,Bachelor,Yes,Yes,Low,86.6,3.2,96.2
+STU1960,Female,15.0,5.6,86.8,82.2,7.0,4.0,Associate,Yes,No,Low,70.6,4.0,77.9
+STU1229,Female,20.0,10.1,69.1,69.3,7.4,0.0,High School,Yes,Yes,Medium,59.2,3.9,68.5
+STU2041,Male,19.0,27.4,59.3,,6.6,3.0,High School,Yes,Yes,Low,75.9,4.0,91.3
+STU1213,Male,19.0,11.5,67.6,67.5,5.9,0.0,Master,Yes,No,Medium,56.9,6.3,64.9
+STU1080,Female,15.0,19.5,84.4,54.6,5.7,3.0,Master,Yes,No,Medium,80.6,4.7,77.7
+STU1149,Male,17.0,5.2,68.9,78.1,5.2,3.0,Bachelor,No,No,Medium,84.4,4.2,74.7
+STU1592,Male,18.0,30.4,79.3,57.3,8.3,5.0,High School,Yes,No,Medium,83.4,2.9,83.7
+STU1708,Female,19.0,15.0,60.7,85.4,8.4,4.0,Associate,Yes,No,Medium,70.1,5.1,83.3
+STU1590,Male,18.0,14.7,93.5,75.2,7.9,2.0,Bachelor,Yes,Yes,Low,87.7,3.7,82.7
+STU1134,Male,18.0,20.6,96.5,91.9,,6.0,High School,Yes,Yes,Medium,73.3,2.9,100.0
+STU1782,Female,17.0,22.1,100.0,99.0,7.9,3.0,PhD,Yes,No,Low,87.9,3.9,100.0
+STU1409,Male,17.0,14.3,91.9,51.5,6.4,0.0,Associate,Yes,Yes,High,93.9,4.0,77.6
+STU1970,Male,,19.6,69.1,66.3,6.8,0.0,High School,Yes,Yes,High,66.7,7.6,72.5
+STU1508,Female,15.0,10.8,69.3,80.2,9.8,4.0,Associate,Yes,Yes,Medium,84.6,0.5,89.1
+STU1877,Male,17.0,17.8,97.5,63.4,7.0,6.0,Bachelor,yes,Yes,Medium,86.2,2.9,84.7
+STU1505,Female,15.0,9.8,58.7,90.9,7.6,4.0,Bachelor,Yes,Yes,Medium,66.1,5.0,83.1
+STU1719,Female,16.0,32.6,100.0,52.1,7.6,2.0,Bachelor,Yes,No,Medium,78.4,4.1,90.3
+STU1348,Male,16.0,16.9,77.7,95.8,7.8,5.0,High School,Yes,No,Medium,80.3,2.1,100.0
+STU1387,Female,16.0,17.7,88.4,82.0,7.7,4.0,Master,No,No,Medium,64.9,6.0,90.7
+STU1001,Female,18.0,,82.2,46.8,4.8,5.0,Associate,Yes,No,Medium,67.4,6.1,67.4
+STU1361,Female,18.0,13.6,81.6,70.3,4.0,1.0,Master,Yes,No,Low,74.2,3.1,77.3
+STU2134,Female,19.0,7.4,83.1,82.5,8.2,3.0,Associate,Yes,No,Low,81.4,4.4,81.2
+STU1476,Male,18.0,17.1,100.0,74.3,7.6,4.0,PhD,Yes,Yes,Medium,94.8,4.7,94.1
+STU1778,Male,17.0,24.0,69.9,,7.9,3.0,Master,Yes,Yes,High,75.0,3.3,88.3
+STU1754,Male,20.0,27.8,82.2,,6.9,1.0,High School,Yes,No,Medium,86.3,5.7,83.3
+STU1173,Male,20.0,9.8,94.1,65.0,7.5,2.0,PhD,Yes,Yes,Medium,82.5,4.8,79.9
+STU1451,Male,18.0,19.6,76.0,74.1,6.5,5.0,Bachelor,Yes,Yes,Medium,85.4,5.2,84.7
+STU1126,Female,17.0,14.6,67.9,77.5,5.2,6.0,High School,Yes,Yes,Medium,67.2,4.4,86.0
+STU1931,Male,17.0,10.6,80.4,63.1,7.6,5.0,Associate,No,No,Low,84.2,3.5,71.6
+STU1531,Female,15.0,18.0,83.2,56.5,7.2,6.0,Associate,Yes,No,Medium,92.7,3.9,88.3
+STU1091,Male,20.0,,100.0,74.5,6.9,2.0,PhD,Yes,No,Low,,3.3,95.0
+STU2162,Female,16.0,14.0,80.9,74.4,8.4,6.0,High School,Yes,No,Medium,70.8,2.9,90.2
+STU1182,Female,20.0,13.6,83.8,85.6,8.4,3.0,Bachelor,No,No,Medium,88.7,2.3,90.1
+STU2027,Female,19.0,17.2,94.6,80.7,6.4,5.0,High School,Yes,No,Medium,82.9,4.2,95.2
+STU2000,Male,18.0,10.9,63.7,56.8,7.5,5.0,Associate,Yes,No,Medium,70.7,5.1,70.7
+STU1252,Female,20.0,26.3,65.2,70.4,7.9,4.0,Bachelor,Yes,Yes,Medium,63.6,3.9,84.4
+STU1070,Male,16.0,14.5,73.0,74.9,7.9,2.0,Bachelor,Yes,No,,92.4,3.0,78.8
+STU1132,Female,16.0,18.9,72.4,93.2,5.1,4.0,Bachelor,No,No,Medium,86.3,4.6,90.4
+STU1301,Female,17.0,1.0,85.7,78.2,5.7,5.0,Bachelor,Yes,Yes,High,76.3,2.0,89.3
+STU2133,Male,17.0,11.0,80.0,78.1,7.8,5.0,High School,Yes,No,Low,87.1,4.8,78.2
+STU1327,Female,16.0,34.2,92.0,59.8,7.4,1.0,High School,Yes,No,Low,86.1,4.8,80.3
+STU2020,Male,17.0,23.0,91.1,82.0,8.4,2.0,High School,Yes,Yes,High,76.0,3.1,92.3
+STU1500,Female,17.0,17.4,90.2,76.8,6.5,3.0,Associate,Yes,No,High,64.2,2.6,87.8
+STU1666,Female,18.0,6.2,86.2,76.8,6.7,5.0,High School,Yes,No,Low,76.4,3.9,83.1
+STU1919,Male,20.0,15.5,79.1,48.5,5.4,1.0,High School,Yes,No,Medium,65.5,5.5,58.6
+STU1496,Female,15.0,17.0,73.8,72.0,6.3,0.0,High School,Yes,No,High,82.5,5.2,74.5
+STU1339,M,15.0,15.4,85.9,79.8,5.6,4.0,PhD,Yes,No,High,85.0,3.2,90.9
+STU1964,Male,18.0,8.6,82.2,75.7,7.0,3.0,High School,Yes,Yes,Medium,73.8,4.1,74.8
+STU1165,Female,15.0,11.6,84.4,64.1,7.3,3.0,Master,Yes,No,High,84.3,3.8,80.1
+STU1029,Male,20.0,20.4,50.5,61.8,8.6,2.0,Associate,Yes,No,Medium,63.2,4.7,66.1
+STU1517,Male,18.0,22.3,70.7,77.5,6.4,0.0,Master,No,Yes,High,64.0,1.7,88.2
+STU1194,Female,16.0,9.7,70.3,89.0,7.6,5.0,PhD,Yes,Yes,,83.3,4.5,90.3
+STU2104,Female,15.0,10.8,86.2,71.4,7.7,5.0,,No,Yes,Low,88.7,4.7,84.5
+STU1170,Female,18.0,6.9,81.9,46.5,6.4,3.0,Bachelor,Yes,Yes,High,93.8,3.3,71.8
+STU2059,Female,15.0,17.1,72.8,71.5,9.8,5.0,Master,Yes,No,High,93.6,4.1,91.8
+STU1174,Female,16.0,13.1,76.6,73.9,7.0,4.0,Associate,Yes,No,High,75.4,3.8,80.4
+STU1519,Male,20.0,12.7,86.3,72.6,8.9,0.0,Associate,Yes,No,Medium,82.5,5.4,82.7
+STU1969,Female,17.0,22.4,86.6,69.8,6.7,5.0,Bachelor,Yes,No,Medium,97.2,5.1,92.6
+STU1702,Male,16.0,16.4,91.0,96.7,7.1,3.0,Bachelor,Yes,No,High,72.6,2.8,99.9
+STU1492,Female,17.0,12.5,60.6,63.6,7.4,1.0,Associate,No,Yes,Medium,50.3,3.1,75.5
+STU1074,Male,16.0,16.3,81.0,52.0,7.2,6.0,Bachelor,Yes,No,Medium,75.9,2.9,75.1
+STU1981,Female,18.0,1.0,77.2,82.0,6.5,2.0,Master,yes,No,Low,85.2,3.3,76.5
+STU1588,Male,17.0,19.6,98.6,73.7,6.1,6.0, high school ,No,Yes,Medium,84.8,2.4,89.3
+STU1235,Female,16.0,12.5,100.0,71.4,4.6,5.0,Master,Yes,Yes,Medium,100.0,3.3,91.0
+STU1215,F,19.0,17.1,,84.8,6.4,2.0,High School,Yes,No,High,82.7,2.4,84.1
+STU1947,Female,16.0,19.5,78.0,69.3,7.2,0.0,Bachelor,Yes,No,High,76.4,2.7,88.1
+STU1133,Female,20.0,7.8,,64.8,8.3,0.0,Associate,Yes,Yes,Medium,91.6,2.6,79.1
+STU2156,Male,20.0,21.2,74.5,80.6,4.1,3.0,High School,No,Yes,Low,76.1,1.5,84.3
+STU1733,Male,19.0,4.6,66.5,51.4,5.5,0.0,High School,Yes,Yes,High,69.7,2.7,62.5
+STU1941,Male,18.0,14.8,100.0,67.7,6.1,5.0,Bachelor,Yes,No,High,96.9,5.1,88.2
+STU1186,Female,17.0,19.9,92.8,75.3,8.9,3.0,High School,Yes,No,Medium,85.1,4.3,88.6
+STU1042,Female,18.0,10.8,90.3,67.1,8.5,1.0, master ,Yes,No,High,89.8,1.3,87.3
+STU1109,Male,15.0,17.0,75.5,58.6,8.0,6.0,Bachelor,No,No,High,80.5,4.5,77.9
+STU1849,Male,17.0,-4.0,76.3,61.0,8.6,1.0,Bachelor,No,No,Medium,72.9,2.8,75.6
+STU1569,Male,16.0,22.3,89.0,68.9,4.8,3.0,PhD,No,No,Low,79.9,0.5,89.2
+STU1651,male,17.0,12.2,86.7,82.1,7.2,1.0,Bachelor,Yes,No,Medium,83.2,2.4,82.3
+STU2001,Male,20.0,15.4,69.9,60.1,8.2,4.0,Associate,Yes,Yes,High,67.1,2.2,74.0
+STU2166,Female,16.0,15.9,80.2,93.1,6.8,6.0, associate ,No,No,High,,2.1,96.8
+STU1484,Male,17.0,21.4,69.7,68.6,7.4,1.0,Associate,Yes,No,Medium,69.4,3.6,86.0
+STU1469,Male,18.0,5.0,75.0,91.9,5.0,,Associate,Yes,Yes,Low,60.8,2.7,81.5
+STU1025,Female,16.0,12.7,92.0,77.5,6.0,3.0,PhD,Yes,Yes,High,100.0,3.8,90.6
+STU1661,Male,17.0,20.6,68.3,53.4,8.0,5.0,Associate,Yes,No,Medium,69.0,4.1,78.6
+STU1680,Male,16.0,18.3,70.2,56.6,7.9,5.0,High School,Yes,Yes,Low,91.0,3.1,76.3
+STU1753,Male,15.0,14.8,82.0,75.4,6.8,0.0,,Yes,No,,91.3,4.5,87.7
+STU1994,Male,19.0,17.6,89.4,56.7,6.4,4.0,Associate,yes,No,Medium,74.5,6.5,79.4
+STU1367,Female,15.0,21.6,77.7,75.5,8.0,0.0,PhD,Yes,No,Medium,,2.6,90.5
+STU1840,Female,16.0,17.7,62.8,86.1,6.7,1.0,Master,Yes,Yes,High,58.2,0.7,90.3
+STU2053,Male,16.0,10.2,72.5,76.3,8.1,2.0,High School,Yes,No,Medium,84.1,5.7,74.4
+STU1384,Male,20.0,18.9,79.5,,7.4,3.0,Bachelor,Yes,No,Low,85.5,2.9,85.2
+STU1455,Male,16.0,18.0,56.0,73.7,7.9,0.0,Bachelor,Yes,No,Low,54.0,1.9,70.2
+STU1265,Female,20.0,19.9,89.9,54.5,7.7,0.0,Bachelor,Yes,No,High,65.8,5.2,73.0
+STU1761,Female,18.0,21.8,69.3,78.5,6.3,1.0,Master,Yes,Yes,Medium,,,86.6
+STU1980,Male,20.0,19.0,70.7,41.4,6.1,1.0,Associate,Yes,Yes,Low,85.9,2.8,72.9
+STU1445,Male,16.0,9.8,86.8,73.9,4.0,1.0,Bachelor,No,Yes,Medium,77.8,3.9,78.4
+STU1396,Male,20.0,11.5,92.8,75.8,6.7,2.0,PhD,Yes,No,Medium,89.3,3.1,91.2
+STU1742,Male,15.0,20.6,97.7,87.3,6.8,4.0,Master,Yes,No,High,82.4,6.4,94.8
+STU1177,Male,,15.7,76.0,81.7,6.9,0.0,Associate,Yes,Yes,Medium,74.3,4.9,82.1
+STU1019,Female,20.0,11.7,92.3,80.5,7.4,4.0,High School,n,No,High,86.6,3.8,96.1
+STU1949,Female,15.0,18.8,60.5,50.1,6.7,6.0,Master,Yes,Yes,Medium,66.7,0.5,80.8
+STU1815,Male,20.0,19.0,90.0,71.0,4.6,5.0,Bachelor,Yes,Yes,Medium,87.2,3.3,89.3
+STU1596,Male,20.0,23.6,89.3,61.6,5.9,4.0,High School,Yes,Yes,Medium,76.4,4.9,83.3
+STU1062,Male,19.0,18.4,100.0,68.4,7.6,0.0,Associate,Yes,Yes,Medium,86.7,6.5,78.2
+STU1273,Male,20.0,30.2,86.4,96.4,5.7,3.0,High School,Yes,No,Medium,83.0,3.9,100.0
+STU2126,Female,15.0,25.0,88.8,62.6,7.4,6.0,High School,yes,No,Low,97.1,2.6,85.4
+STU1279,Female,15.0,23.5,66.3,83.1,8.8,3.0,,No,No,High,70.2,3.9,96.1
+STU1842,Female,20.0,5.3,73.6,90.2,8.4,4.0,Bachelor,No,No,High,74.9,2.0,86.6
+STU1369,Male,18.0,21.4,69.0,99.0,4.4,6.0,Associate,No,Yes,Medium,76.2,1.1,100.0
+STU1887,Male,19.0,,90.3,33.0,6.8,6.0,High School,Yes,No,Medium,94.4,2.5,65.1
+STU2015,Male,19.0,20.5,78.4,91.7,,2.0,Master,Yes,Yes,Medium,75.6,0.5,100.0
+STU1860,Female,17.0,17.0,92.6,88.7,,6.0,Master,Yes,No,Low,,5.4,100.0
+STU1721,Female,,13.7,71.4,61.8,6.5,5.0,High School,Yes,Yes,High,64.4,2.7,76.7
+STU1826,Male,20.0,13.8,100.0,74.8,6.6,1.0,Bachelor,No,No,High,97.0,5.0,84.6
+STU1548,Male,20.0,17.3,98.8,74.2,7.8,4.0,Master,Yes,Yes,Low,87.4,0.7,95.7
+STU1880,Female,15.0,10.3,78.2,64.5,6.4,0.0,High School,Yes,No,High,80.3,4.1,74.4
+STU1900,Female,17.0,24.9,72.4,75.3,,2.0,Bachelor,Yes,Yes,Medium,64.7,3.8,84.5
+STU1457,Female,19.0,10.3,71.3,56.9,10.0,0.0,PhD,Yes,Yes,Low,74.5,3.5,65.7
+STU1394,Female,18.0,19.9,88.3,72.9,7.4,2.0,Associate,No,Yes,Medium,88.7,5.8,
+STU1676,M,20.0,18.2,82.9,74.1,7.7,0.0,High School,No,Yes,High,,3.8,86.8
+STU1912,Female,17.0,20.6,99.9,70.7,4.1,4.0,Bachelor,Yes,No,Medium,84.0,6.2,92.2
+STU1965,Female,17.0,10.1,70.2,72.0,8.0,1.0,Associate,Yes,No,Medium,66.5,4.4,71.9
+STU1376,Male,15.0,12.1,75.6,84.7,7.8,3.0,High School,Yes,No,High,86.2,3.1,89.5
+STU1413,Male,16.0,24.3,90.9,63.2,7.9,6.0,Bachelor,Yes,No,High,90.0,3.1,97.6
+STU1075,Male,17.0,19.2,99.8,52.1,7.2,4.0,Bachelor,Yes,Yes,Medium,84.1,4.7,85.1
+STU2122,Male,16.0,21.4,80.1,64.7,6.4,0.0,Bachelor,Yes,No,Medium,61.8,3.5,78.2
+STU1863,Female,19.0,20.4,90.6,,6.8,1.0,Associate,Yes,No,Medium,100.0,3.5,88.3
+STU1501,Female,16.0,20.1,100.0,90.3,8.8,2.0,Bachelor,Yes,No,Medium,91.6,3.1,100.0
+STU1942,,16.0,16.4,92.0,81.1,8.1,5.0,High School,yes,No,Low,97.7,3.4,89.5
+STU1617,Female,17.0,15.3,63.8,73.6,6.9,3.0,Bachelor,Yes,No,Medium,62.4,7.0,76.9
+STU1115,Male,15.0,16.6,99.3,43.1,6.3,4.0,Associate,Yes,Yes,Medium,84.7,3.5,77.3
+STU1418,Female,20.0,12.0,92.5,60.5,5.9,0.0,High School,Yes,No,Medium,96.0,5.3,67.9
+STU1602,Female,17.0,17.6,88.3,67.4,7.5,6.0,Bachelor,Yes,No,High,76.7,4.5,87.1
+STU1605,Female,19.0,6.9,66.0,74.0,9.7,0.0,High School,Yes,Yes,High,78.7,2.7,71.2
+STU1090,F,16.0,20.6,68.1,75.5,4.9,2.0,Bachelor,Yes,No,Medium,82.2,5.4,87.4
+STU2149,Female,15.0,2.6,86.3,,5.9,3.0,High School,Yes,Yes,High,78.6,4.0,75.3
+STU1499,Male,19.0,18.0,67.7,76.3,7.1,3.0, bachelor ,Yes,Yes,Medium,71.7,4.6,86.5
+STU1876,Female,18.0,16.0,71.1,73.4,9.2,2.0,High School,No,Yes,High,81.2,2.1,84.6
+STU1927,Male,15.0,11.4,73.1,92.6,6.8,2.0,Master,Yes,No,Medium,72.9,5.4,86.1
+STU1999,Female,16.0,14.2,100.0,87.6,5.7,5.0,Bachelor,No,Yes,Medium,93.2,2.3,99.4
+STU1012,Female,19.0,11.4,70.3,75.9,6.5,5.0,Bachelor,Yes,Yes,High,73.0,3.3,85.3
+STU1397,Female,20.0,16.9,93.2,73.1,7.3,0.0,PhD,Yes,No,Medium,76.7,5.6,86.7
+STU1755,Female,17.0,,86.6,56.5,5.1,5.0,PhD,Yes,Yes,Medium,68.0,1.9,77.7
+STU1556,Male,17.0,23.4,66.9,81.9,7.2,0.0,Associate,Yes,Yes,Medium,55.6,2.5,85.8
+STU1043,Female,19.0,33.9,95.4,56.8,7.8,3.0,High School,Yes,No,,100.0,3.6,90.5
+STU1168,Female,20.0,14.8,96.6,59.3,6.0,5.0,Bachelor,Yes,No,Medium,87.5,5.2,82.1
+STU1417,Male,18.0,18.9,91.0,80.8,6.0,3.0,Bachelor,Yes,Yes,High,76.6,2.8,93.5
+STU1577,Female,19.0,13.8,97.1,60.6,7.5,5.0,High School,Yes,No,Medium,87.3,3.2,83.8
+STU1268,Male,15.0,17.0,90.9,56.1,7.4,3.0,Associate,No,No,Medium,85.9,4.4,79.2
+STU1808,Male,16.0,15.4,73.0,58.5,7.1,0.0,Bachelor,Yes,Yes,Medium,66.4,6.5,69.7
+STU1427,Male,16.0,9.8,77.4,59.9,8.6,5.0,Bachelor,No,Yes,High,84.6,4.1,76.6
+STU1691,Male,20.0,12.6,,52.4,7.9,2.0,Bachelor,Yes,Yes,Medium,72.9,4.9,74.3
+STU1545,Male,18.0,9.7,,48.9,7.5,4.0,Master,Yes,Yes,Medium,77.1,5.0,74.6
+STU2123,Female,19.0,22.6,84.3,52.0,7.5,2.0,,Yes,No,High,91.8,5.4,84.1
+STU1675,Female,15.0,22.6,100.0,99.0,5.4,2.0,PhD,No,Yes,High,90.1,3.9,100.0
+STU1690,Female,19.0,11.9,77.1,58.5,6.0,6.0,Associate,Yes,No,Medium,75.7,0.5,77.7
+STU2055,Male,18.0,12.4,97.4,31.3,6.7,1.0,Bachelor,Yes,No,Medium,,3.1,63.7
+STU2177,Male,15.0,13.2,77.7,77.2,6.9,3.0,Bachelor,Yes,No,Medium,80.2,,78.0
+STU2033,Female,19.0,21.9,99.0,78.8,6.4,3.0,Bachelor,Yes,No,Medium,100.0,4.1,100.0
+STU2035,Male,17.0,6.5,78.5,50.8,6.2,6.0,Associate,No,No,High,,3.4,
+STU1258,Male,15.0,11.6,74.6,62.4,6.8,0.0,High School,Yes,No,High,81.2,1.1,73.9
+STU1336,Female,17.0,18.2,85.0,50.8,7.7,4.0,,Yes,Yes,Medium,82.7,3.9,83.4
+STU1016,Male,20.0,19.6,67.4,59.5,5.9,0.0,High School,Yes,No,Low,90.7,1.2,73.8
+STU1902,Male,17.0,11.4,80.9,63.3,6.9,5.0,High School,No,Yes,Medium,74.4,3.6,78.6
+STU1325,Female,18.0,8.9,99.4,68.2,7.2,0.0,High School,yes,No,Medium,93.5,2.5,80.9
+STU1608, Male ,16.0,13.5,86.1,68.4,5.6,1.0,Bachelor,Yes,No,Low,81.7,1.0,79.0
+STU2054,Male,15.0,25.8,97.1,67.5,5.5,4.0,Bachelor,Yes,No,Low,94.8,4.5,91.2
+STU1791,Male,,25.4,80.1,77.8,5.8,3.0,Associate,No,No,Medium,74.0,2.9,86.8
+STU1223,Female,16.0,28.9,86.3,37.9,6.2,2.0,High School,Yes,Yes,High,86.6,1.1,78.9
+STU1180,Female,17.0,16.7,68.6,59.2,5.2,3.0,High School,Yes,No,Medium,,3.8,69.0
+STU1100,Female,15.0,21.8,59.3,75.4,6.4,1.0,Bachelor,Yes,Yes,Low,53.0,1.2,82.3
+STU1522,Male,16.0,16.2,100.0,54.6,6.2,3.0,High School,Yes,No,Medium,89.2,0.5,83.6
+STU1023,Female,20.0,22.0,,70.4,8.9,6.0,Associate,Yes,No,Medium,76.0,3.2,90.0
+STU1357,F,17.0,17.5,100.0,56.2,5.1,4.0,High School,Yes,No,Low,91.6,3.6,77.0
+STU1734,Male,16.0,8.7,64.1,,7.2,6.0,High School,Yes,No,High,64.4,,68.9
+STU2094,Male,17.0,6.9,84.9,61.0,8.2,3.0,High School,Yes,No,Medium,93.2,5.7,78.8
+STU2112,Male,19.0,23.9,78.3,61.9,7.4,3.0,Master,Yes,No,Medium,,3.4,81.6
+STU1612,Female,15.0,23.0,82.1,84.6,8.4,5.0,Bachelor,No,Yes,Medium,76.8,4.5,94.3
+STU2010,Male,15.0,10.6,78.4,84.5,7.8,4.0,High School,Yes,No,,69.3,1.2,87.9
+STU1341,Male,20.0,16.3,66.5,51.2,7.1,0.0,Associate,No,No,High,61.6,3.4,68.7
+STU1432,Female,15.0,20.7,69.6,66.1,6.3,3.0,Associate,No,Yes,Medium,87.9,4.4,75.3
+STU1962,Male,15.0,24.5,85.6,70.0,6.3,1.0,,Yes,No,Medium,83.6,2.1,88.9
+STU1218,Male,17.0,14.1,84.8,70.1,7.9,0.0,High School,Yes,No,High,79.8,2.4,89.9
+STU1204,male,17.0,5.8,84.7,64.0,6.7,5.0,Bachelor,Yes,No,Medium,75.5,3.0,73.5
+STU1906,Female,18.0,16.2,75.9,62.4,6.7,6.0,High School,Yes,Yes,Medium,95.0,5.5,84.1
+STU1923,Female,20.0,31.3,69.1,74.1,6.7,5.0,Bachelor,No,Yes,High,75.2,4.0,100.0
+STU1094,Male,17.0,3.4,96.4,86.3,6.4,6.0,Master,Yes,No,Low,95.2,0.5,94.2
+STU1911,Female,15.0,15.2,84.1,80.5,7.0,0.0,Master,Yes,Yes,Medium,85.1,5.2,84.9
+STU1069,Male,19.0,14.5,85.7,62.4,5.8,1.0,High School,No,Yes,High,76.3,4.2,72.6
+STU1895,Female,16.0,12.3,73.4,72.6,6.3,0.0,Master,No,No,High,75.2,5.5,81.1
+STU1285,Female,17.0,27.5,72.5,62.0,6.8,2.0,High School,No,Yes,High,69.8,5.7,81.4
+STU1697,Female,19.0,13.8,98.8,74.2,6.9,3.0,Bachelor,Yes,No,Medium,72.0,2.9,87.3
+STU1086,Male,20.0,18.2,81.3,,8.1,6.0,Associate,Yes,No,High,79.0,2.7,89.5
+STU1435,Male,15.0,,90.8,74.3,8.3,0.0,Associate,n,No,Medium,81.2,2.8,73.4
+STU1797,Male,19.0,5.3,73.0,66.2,7.5,2.0,Master,Yes,No,Low,63.2,4.9,68.1
+STU1154,Female,19.0,21.0,95.6,70.4,,0.0,High School,Yes,No,Low,77.8,3.1,86.7
+STU1076,Male,18.0,14.6,79.8,77.2,7.1,4.0,Bachelor,No,No,High,70.0,0.9,91.2
+STU2043,Female,15.0,21.3,81.5,71.1,5.4,3.0,High School,Yes,No,Medium,80.0,2.9,84.6
+STU1581,Female,19.0,16.6,85.1,80.7,8.6,4.0,PhD,Yes,No,Medium,73.4,3.5,91.9
+STU1447,Female,16.0,9.0,72.7,49.8,9.8,2.0,High School,Yes,No,Low,78.5,5.4,59.3
+STU1704,Female,15.0,7.1,89.4,46.7,7.5,3.0,Bachelor,Yes,No,Medium,81.7,5.1,67.0
+STU1189,Female,17.0,1.0,69.0,64.8,7.6,3.0,Bachelor,Yes,Yes,Medium,58.5,3.7,68.6
+STU1272,,19.0,13.2,89.2,64.0,7.6,0.0,Associate,Yes,Yes,Medium,84.2,3.5,77.5
+STU1237,Male,18.0,15.0,84.9,71.6,6.2,1.0,Master,Yes,No,Medium,93.2,2.4,86.6
+STU1488,Male,17.0,11.1,88.7,84.1,6.0,1.0,Associate,Yes,No,Low,76.7,0.8,88.6
+STU2160,Female,20.0,19.7,72.5,99.0,8.1,5.0,Bachelor,Yes,No,Medium,86.8,2.0,96.9
+STU1560,Female,17.0,20.8,97.7,69.2,8.1,1.0,Bachelor,Yes,Yes,High,87.2,5.9,92.7
+STU1118,Female,16.0,8.4,80.0,88.8,8.7,3.0,Associate,Yes,No,Medium,66.4,0.5,86.0
+STU1638,Female,17.0,32.2,78.9,73.3,8.9,4.0,High School,No,Yes,Medium,,4.7,92.5
+STU2128,Female,20.0,11.4,73.7,77.3,9.1,6.0,High School,Yes,Yes,Medium,82.0,3.6,88.3
+STU1751,Male,18.0,17.8,100.0,56.3,5.3,6.0,Bachelor,Yes,No,Medium,86.4,2.7,88.9
+STU1513,Male,19.0,14.6,96.1,95.5,6.3,2.0,Master,Yes,Yes,Medium,76.2,2.9,100.0
+STU1634,Male,20.0,26.2,84.0,32.9,7.1,5.0,Bachelor,yes,No,Medium,84.2,5.2,75.3
+STU1786,Male,18.0,17.8,59.7,51.8,5.7,0.0,Bachelor,Yes,Yes,Medium,56.8,3.0,67.0
+STU2007,Female,18.0,13.6,66.8,70.0,10.0,6.0,PhD,No,No,Low,76.9,6.8,80.3
+STU1853,Female,17.0,25.0,61.5,57.1,6.5,0.0,Associate,Yes,Yes,Medium,76.9,5.4,74.2
+STU1127,male,16.0,20.7,86.1,68.2,6.1,4.0,Master,Yes,Yes,Low,74.7,2.4,88.8
+STU1117,Female,,7.2,73.2,98.6,7.4,3.0,High School,Yes,Yes,High,69.4,2.6,92.6
+STU1474,Male,18.0,13.2,84.6,78.7,7.8,2.0,Master,Yes,No,Medium,83.5,2.5,87.7
+STU1741,Male,17.0,24.7,77.5,66.7,5.4,6.0,High School,No,No,Medium,93.8,3.8,90.4
+STU1993,Female,15.0,9.8,85.7,60.7,5.9,3.0,High School,Yes,Yes,High,79.8,5.6,77.7
+STU1058,Female,16.0,20.8,82.3,89.2,7.0,2.0,Bachelor,Yes,No,Medium,66.1,2.3,99.0
+STU1604,Female,15.0,10.9,87.9,84.9,7.2,2.0,PhD,Yes,No,Medium,75.5,4.3,93.7
+STU1787,Female,18.0,21.5,66.8,53.8,9.2,1.0,PhD,Yes,No,Low,76.9,1.9,75.1
+STU1971,Male,18.0,17.4,85.7,64.7,5.6,5.0,Master,Yes,Yes,High,83.9,8.3,85.8
+STU1657,Female,18.0,13.3,80.0,68.9,5.7,2.0,High School,Yes,No,Medium,80.2,5.5,82.1
+STU1903,Male,19.0,16.2,86.6,81.2,9.3,6.0,Master,Yes,Yes,Medium,76.0,3.7,94.6
+STU1922,Female,19.0,18.3,84.7,59.0,8.9,3.0, associate ,No,Yes,High,79.1,5.7,76.6
+STU1106,Female,16.0,9.6,77.2,77.8,6.9,,Associate,Yes,Yes,Medium,69.3,1.8,81.2
+STU1636,Male,18.0,14.3,80.2,69.3,6.8,4.0,Master,Yes,No,Medium,94.7,4.0,92.0
+STU1370,Female,17.0,21.9,93.1,61.6,7.5,1.0,High School,Yes,No,Medium,70.1,2.5,73.5
+STU1269,Male,18.0,18.9,61.7,59.9,5.7,0.0,Associate,Yes,No,Medium,65.2,2.9,71.4
+STU1656,Male,17.0,7.0,67.6,68.6,10.0,3.0,Bachelor,Yes,No,High,86.6,2.0,74.5
+STU1047,Male,17.0,27.1,53.1,69.0,6.8,2.0,Bachelor,Yes,No,High,57.6,1.9,85.5
+STU1350,Male,20.0,16.3,74.6,64.3,6.9,5.0,Bachelor,Yes,Yes,Low,83.6,4.1,84.0
+STU1774,Female,15.0,19.9,74.7,48.5,9.3,6.0,Master,Yes,Yes,Medium,80.0,5.3,74.2
+STU1196,Male,15.0,4.6,91.0,80.8,5.8,2.0,Bachelor,Yes,No,Medium,98.1,7.0,80.0
+STU1103,Male,17.0,15.1,90.5,98.6,9.0,5.0,Bachelor,Yes,No,Low,84.7,1.7,100.0
+STU1005,Male,19.0,16.3,100.0,70.8,8.2,1.0, bachelor ,Yes,No,Low,86.3,2.5,83.6
+STU1620,Male,17.0,,86.4,75.7,7.4,2.0,PhD,Yes,Yes,Medium,74.4,4.2,96.6
+STU1991,Female,15.0,17.5,100.0,70.9,7.0,6.0, bachelor ,Yes,No,High,72.4,4.2,88.9
+STU1053,Female,20.0,25.6,100.0,74.1,7.3,4.0,Master,Yes,Yes,Medium,84.6,3.1,100.0
+STU1264,Male,20.0,18.9,94.2,67.3,6.2,4.0,Bachelor,Yes,No,Medium,86.2,6.6,85.0
+STU2093,Male,17.0,21.7,67.6,61.0,6.1,2.0,,Yes,No,High,58.1,2.3,78.2
+STU1444,Male,15.0,11.2,82.7,82.3,8.0,0.0,Associate,Yes,Yes,Medium,81.1,2.7,84.1
+STU1972,Male,20.0,18.9,67.0,71.0,5.9,2.0,Bachelor,No,No,Medium,68.7,1.0,75.6
+STU1783,Male,17.0,14.6,,71.3,6.8,5.0,PhD,Yes,No,High,80.8,3.4,92.6
+STU1847,Male,20.0,17.6,90.7,77.2,6.2,1.0,Bachelor,Yes,Yes,Medium,79.6,6.8,86.9
+STU1692,Female,16.0,20.3,61.6,69.0,5.4,2.0,Bachelor,Yes,No,Medium,80.5,5.9,80.8
+STU1305,Female,16.0,13.4,81.3,87.3,6.6,2.0,Bachelor,No,No,Medium,83.4,4.6,88.7
+STU1342,Female,19.0,19.8,92.0,67.5,7.3,3.0,Bachelor,No,No,High,82.9,6.0,85.2
+STU1867,Female,18.0,20.9,88.3,45.4,5.4,2.0,,Yes,No,Medium,81.7,6.4,73.8
+STU1314,male,16.0,22.2,98.4,69.3,7.4,4.0,Associate,Yes,Yes,High,76.7,6.3,93.7
+STU1150,Male,15.0,21.0,76.9,72.8,7.7,3.0,Associate,Yes,Yes,Medium,77.0,3.1,87.7
+STU1125,Male,17.0,17.9,88.6,74.1,5.4,6.0,Associate,No,Yes,High,78.2,2.4,88.5
+STU2063,Male,18.0,13.7,70.1,52.4,7.3,1.0,High School,Yes,Yes,Medium,62.3,3.1,67.0
+STU1575,Female,19.0,,92.2,65.2,6.7,5.0,Bachelor,Yes,Yes,Medium,86.9,4.2,85.0
+STU1698,Female,15.0,17.1,82.8,70.9,9.1,2.0,PhD,Yes,Yes,Medium,88.7,0.5,86.5
+STU1665,Male,17.0,20.9,91.0,73.4,6.2,6.0,Bachelor,Yes,Yes,Low,96.0,4.4,90.1
+STU1051,Male,18.0,17.8,83.3,72.7,8.5,4.0,High School,Yes,Yes,Medium,82.8,6.0,84.2
+STU1727,Male,16.0,11.4,80.5,69.5,6.7,5.0,Bachelor,Yes,No,Medium,70.9,6.7,83.8
+STU1800,Female,20.0,,79.9,73.1,7.7,1.0,Bachelor,Yes,Yes,Medium,80.4,3.3,88.3
+STU1354,Female,18.0,19.0,83.2,74.5,9.8,2.0,Master,Yes,Yes,Low,81.3,2.8,85.1
+STU2153,Male,15.0,19.0,80.9,67.5,6.9,3.0,High School,Yes,No,Medium,92.8,3.0,88.1
+STU1143,Female,19.0,18.0,98.4,82.2,7.6,,Associate,Yes,No,High,83.9,3.4,95.2
+STU1471,Male,20.0,16.6,78.8,76.2,7.7,2.0,Bachelor,Yes,No,Low,84.8,4.9,83.4
+STU1654,Male,19.0,,90.3,,6.7,3.0,Master,Yes,Yes,,100.0,4.5,85.2
+STU1400,Male,17.0,30.2,87.6,92.9,7.3,3.0,Master,Yes,Yes,Low,87.6,5.1,100.0
+STU2154,,15.0,18.4,84.8,81.5,7.0,1.0,Master,Yes,Yes,Medium,93.7,5.5,90.0
+STU1938,Male,20.0,13.9,83.0,64.2,6.9,1.0,High School,Yes,Yes,High,100.0,4.4,77.8
+STU1321,Female,15.0,19.6,81.3,73.3,7.9,3.0,High School,Yes,No,Medium,79.9,2.7,86.6
+STU1020,,18.0,12.9,91.2,37.3,6.0,0.0,Bachelor,No,No,Medium,82.4,4.7,65.5
+STU1685,Female,16.0,26.3,97.5,34.2,7.8,6.0,Bachelor,Yes,No,High,90.3,2.8,86.0
+STU1036,Male,18.0,12.6,82.3,56.5,8.1,6.0,Bachelor,Yes,No,Medium,80.8,1.3,77.6
+STU1825,Female,18.0,15.8,90.1,76.8,5.6,0.0,Bachelor,Yes,Yes,Medium,84.7,2.8,96.3
+STU1506,female,15.0,8.5,83.5,73.2,6.9,0.0,Associate,Yes,No,Medium,76.6,6.0,73.6
+STU1828,Male,17.0,18.9,82.8,86.2,7.5,4.0,Bachelor,Yes,No,Medium,78.9,3.6,99.7
+STU2071,Female,16.0,14.9,79.1,76.7,5.5,1.0,Associate,Yes,Yes,High,87.5,2.4,82.4
+STU1408,Female,20.0,11.5,94.5,74.4,6.6,0.0,,Yes,No,Medium,87.5,2.4,89.5
+STU1818,Female,16.0,16.2,80.8,98.4,5.8,3.0,PhD,Yes,Yes,Medium,78.6,2.4,99.5
+STU1538,Male,18.0,19.5,94.7,94.8,6.7,5.0,Master,Yes,No,Medium,92.6,3.7,100.0
+STU1759,Male,15.0,15.8,63.8,81.7,7.5,5.0,Bachelor,Yes,No,Medium,69.9,2.7,90.4
+STU2069,Male,19.0,20.7,85.4,58.2,5.0,2.0,Bachelor,Yes,No,High,73.9,3.5,80.9
+STU1893,Male,15.0,26.8,81.4,60.4,8.1,6.0,Bachelor,Yes,Yes,High,83.5,2.8,95.8
+STU1039,Male,16.0,15.6,84.6,68.8,9.0,1.0,Master,No,Yes,Medium,76.5,6.5,78.5
+STU1176,Male,20.0,20.2,84.6,63.7,7.8,6.0,Associate,Yes,No,Medium,93.6,2.8,89.4
+STU1246,Female,19.0,110.0,86.8,90.6,5.3,4.0,High School,Yes,Yes,Medium,93.3,5.5,90.6
+STU1811,Male,18.0,6.4,87.1,86.9,6.0,3.0,High School,Yes,No,Medium,82.5,2.0,89.7
+STU2085,Female,20.0,14.2,70.1,68.8,6.1,6.0,High School,Yes,Yes,Low,60.1,3.7,73.0
+STU2078,Male,18.0,11.2,72.7,57.8,5.9,4.0,Associate,Yes,No,High,91.8,3.8,76.7
+STU1785,Female,19.0,27.1,81.0,72.4,6.6,0.0,Master,Yes,No,Medium,87.2,1.2,98.0
+STU1219,Female,20.0,5.3,88.4,70.0,7.9,2.0,Associate,No,Yes,Medium,92.9,5.8,75.1
+STU1490,Female,17.0,16.6,71.6,57.9,6.1,0.0,High School,Yes,No,High,79.6,3.5,70.0
+STU1155,Male,15.0,25.3,84.3,58.5,5.7,1.0,Bachelor,yes,Yes,Low,75.5,5.9,80.4
+STU1639,Female,17.0,25.7,74.5,85.2,6.7,4.0,Bachelor,Yes,No,Medium,69.4,2.7,95.2
+STU1663, Male ,17.0,16.2,91.8,46.4,7.2,5.0,High School,Yes,Yes,Medium,96.5,4.1,74.7
+STU1854,Female,20.0,10.4,76.9,75.0,9.2,1.0,Bachelor,Yes,Yes,High,77.8,4.7,81.2
+STU1288, Male ,19.0,26.4,80.7,81.8,6.8,2.0,Bachelor,No,Yes,High,63.6,5.5,89.9
+STU1626,Male,18.0,16.3,97.0,85.0,9.2,6.0,PhD,Yes,No,Low,99.8,3.4,100.0
+STU1747,Male,20.0,20.1,90.3,59.0,7.1,0.0,Bachelor,Yes,No,Low,68.7,2.9,75.1
+STU1686,Male,20.0,5.9,100.0,65.4,5.0,3.0,Bachelor,Yes,No,Low,94.9,3.7,83.7
+STU1873,Female,19.0,22.9,60.3,57.8,8.6,2.0,High School,No,No,Low,53.8,1.5,68.2
+STU1570,Female,18.0,32.4,57.4,58.3,8.0,6.0,Bachelor,yes,No,Low,66.1,4.0,79.6
+STU2144,Female,16.0,5.1,92.2,81.7,8.9,1.0,High School,Yes,No,High,78.6,6.0,81.4
+STU1735,M,20.0,8.4,100.0,60.9,6.9,3.0,Bachelor,No,No,High,91.5,4.2,81.3
+STU1793,Male,16.0,5.9,67.9,55.2,8.2,6.0,,Yes,No,Low,59.7,2.7,65.9
+STU1018,Male,15.0,20.7,,65.3,7.3,2.0,Bachelor,Yes,Yes,Low,72.0,3.3,78.9
+STU1128,,15.0,19.4,94.6,68.4,7.3,0.0,Associate,Yes,No,High,76.8,2.0,87.9
+STU1323,Male,17.0,9.5,65.3,47.1,5.9,5.0,Bachelor,Yes,No,Medium,73.0,3.3,70.2
+STU1256,Female,19.0,16.7,88.4,68.9,6.1,0.0,Associate,Yes,No,,86.5,6.5,82.5
+STU1944,Male,16.0,20.8,88.8,85.7,6.3,5.0,Master,Yes,Yes,Medium,91.4,3.9,98.0
+STU2180,Male,19.0,23.6,72.6,49.7,,4.0,High School,Yes,No,Low,72.5,4.7,75.9
+STU1191,Female,18.0,,74.5,66.8,8.4,1.0,Master,Yes,Yes,Low,63.7,3.7,83.5
+STU1116,Female,17.0,21.9,86.6,77.3,6.3,3.0,High School,Yes,No,Medium,73.7,3.3,88.2
+STU2174,Female,20.0,13.0,94.7,77.1,7.7,2.0,Associate,Yes,No,High,86.1,5.2,92.0
+STU1889,Male,15.0,12.3,80.0,61.6,9.3,2.0,PhD,Yes,Yes,Low,74.1,4.2,76.9
+STU1607,Female,16.0,16.3,94.4,60.0,7.0,0.0,Bachelor,Yes,Yes,Medium,79.1,4.2,82.7
+STU1181,Female,16.0,17.4,71.6,74.6,7.0,6.0,Bachelor,Yes,No,Low,77.4,4.7,81.7
+STU1302,Male,19.0,17.8,93.7,48.0,6.9,4.0, phd ,Yes,Yes,High,91.8,3.6,85.3
+STU1497,Male,18.0,11.6,94.1,,9.1,0.0,,No,No,Low,74.2,3.4,81.3
+STU1349,Female,19.0,8.5,85.9,81.4,6.6,1.0,High School,Yes,Yes,Medium,81.1,3.8,84.2
+STU2036,Female,19.0,13.2,72.4,65.6,6.7,0.0,High School,Yes,No,Low,75.1,4.9,69.6
+STU1983,Female,15.0,15.8,,86.5,7.3,6.0,Associate,Yes,Yes,Medium,80.9,2.9,97.0
+STU1745,Female,19.0,13.8,85.0,43.7,7.8,5.0,Master,Yes,Yes,High,74.8,0.7,77.4
+STU2152,Female,18.0,11.3,88.8,60.1,9.1,3.0,Bachelor,No,No,Medium,100.0,0.9,81.4
+STU1518,Female,20.0,19.6,100.0,68.4,6.9,2.0,High School,Yes,Yes,Medium,84.4,3.6,86.7
+STU1373,Male,20.0,26.1,77.4,72.9,7.6,2.0,High School,Yes,Yes,Medium,79.7,1.3,90.7
+STU1046,Female,19.0,8.5,78.6,74.7,7.5,4.0,Bachelor,Yes,No,High,94.9,4.0,86.2
+STU1477,Male,20.0,20.2,74.3,66.9,7.7,3.0,Bachelor,Yes,No,Medium,,2.1,87.3
+STU1158,Female,18.0,4.1,78.7,73.0,7.8,5.0,Master,Yes,No,Medium,78.4,1.5,81.3
+STU2047,Male,17.0,15.5,77.3,51.5,7.6,1.0,High School,Yes,Yes,Medium,72.3,3.7,69.3
+STU1172,Female,19.0,13.7,67.5,90.4,,1.0,High School,Yes,Yes,Medium,76.0,4.4,87.8
+STU1017,Female,20.0,8.4,74.6,95.0,8.0,0.0,High School,Yes,Yes,Medium,63.9,5.1,86.3
+STU1512,Female,20.0,10.9,83.6,85.9,8.4,4.0,Bachelor,Yes,No,Medium,87.9,2.6,91.1
+STU1049,Female,17.0,18.3,70.3,61.8,8.2,0.0,Bachelor,Yes,Yes,High,79.7,2.3,86.4
+STU1192,Male,16.0,14.5,100.0,64.9,7.7,1.0,Associate,Yes,No,High,87.4,3.7,86.7
+STU1547,Male,18.0,22.1,90.3,54.1,8.0,5.0,High School,Yes,Yes,Medium,100.0,5.4,91.0
+STU1516,Male,,7.9,94.2,69.3,5.7,3.0,High School,Yes,No,Medium,82.1,1.4,80.5
+STU1978,Male,15.0,17.8,73.3,66.0,8.7,0.0,Bachelor,Yes,Yes,Medium,76.1,3.2,78.0
+STU1939,Female,18.0,17.2,55.2,34.6,,6.0,Associate,Yes,No,High,59.8,4.3,57.3
+STU1829,Female,,14.1,76.9,,8.1,6.0,Associate,Yes,No,High,68.7,2.0,84.0
+STU1984,Male,18.0,16.2,68.0,63.5,6.7,4.0,Bachelor,Yes,No,High,89.2,3.2,82.2
+STU1481,Male,17.0,19.2,76.2,72.4,5.3,,Master,Yes,No,Medium,77.3,4.9,80.7
+STU2129,Female,17.0,26.3,83.9,60.4,6.7,4.0,Bachelor,Yes,Yes,Low,75.8,3.2,90.8
+STU1284,Male,17.0,8.7,,49.0,7.8,5.0,High School,Yes,Yes,Medium,64.9,4.9,59.5
+STU2030,Male,19.0,20.5,95.8,80.8,5.6,2.0,Master,No,No,,72.6,1.6,100.0
+STU1798,Male,20.0,28.2,88.0,76.0,8.8,5.0,High School,Yes,Yes,Medium,71.9,3.5,94.4
+STU1940, Male ,19.0,14.0,80.9,,8.6,4.0,Bachelor,Yes,No,High,98.6,5.3,81.8
+STU1226,Female,18.0,5.5,82.6,70.6,6.8,1.0,Master,Yes,Yes,Medium,98.6,3.2,80.8
+STU1027,Male,20.0,13.0,94.1,77.4,9.7,2.0,High School,Yes,Yes,Medium,85.5,4.2,87.1
+STU1283,Male,16.0,20.4,118.0,79.9,5.9,2.0, high school ,Yes,Yes,High,77.6,2.3,89.0
+STU2150,Female,17.0,8.3,92.0,58.1,8.5,4.0,Bachelor,No,No,Low,72.5,5.5,68.0
+STU1438,Female,18.0,20.3,65.1,84.0,5.9,6.0,Associate,Yes,Yes,Medium,68.7,1.9,88.9
+STU2168,Female,15.0,12.4,68.0,80.6,7.4,4.0,High School,Yes,No,High,75.9,4.4,83.2
+STU1365,Female,19.0,20.4,78.2,66.7,8.7,6.0,PhD,Yes,No,Medium,76.1,3.6,89.4
+STU1230,Male,17.0,22.1,96.6,78.3,6.3,4.0,High School,Yes,Yes,Medium,75.3,3.9,92.2
+STU1038,Male,16.0,10.0,80.5,80.1,8.7,4.0,,Yes,No,Medium,74.0,2.6,86.5
+STU1670,Male,20.0,13.8,85.9,72.3,5.8,6.0,Bachelor,No,No,High,80.6,3.0,87.1
+STU1750,Female ,16.0,3.9,79.3,42.8,8.1,0.0,Master,Yes,No,Medium,74.7,4.1,61.5
+STU1211,Female,19.0,9.3,80.2,61.1,7.7,5.0,Master,Yes,Yes,High,80.2,3.2,82.9
+STU1375,Male,17.0,5.9,90.8,69.3,5.0,2.0,,Yes,No,Medium,91.6,3.0,75.6
+STU1470,Female,15.0,15.4,89.2,74.9,7.5,6.0,Associate,Yes,No,Low,81.0,0.7,88.6
+STU1883,Female,20.0,8.2,76.3,74.6,8.4,2.0,High School,No,Yes,High,89.6,1.6,89.3
+STU1059,Male,16.0,24.0,63.6,45.1,8.8,5.0,High School,Yes,No,Low,62.5,2.6,69.0
+STU1688,Female,19.0,23.4,77.7,66.8,6.8,2.0,High School,Yes,No,High,65.6,0.5,83.1
+STU1033,Male,18.0,16.9,73.4,60.1,,4.0,Bachelor,No,Yes,Medium,77.2,2.5,77.7
+STU2011,Female,20.0,15.0,74.5,99.0,8.8,5.0,High School,Yes,No,,67.4,3.2,97.7
+STU2176,Female,15.0,22.8,82.9,76.7,8.4,0.0,Associate,Yes,No,High,68.2,3.9,89.5
+STU1195,Male,20.0,22.9,76.0,35.7,6.8,6.0,Bachelor,Yes,Yes,High,69.4,2.5,74.6
+STU2106,Female,19.0,22.5,89.9,74.4,6.5,1.0,Master,Yes,Yes,Low,81.5,4.6,85.0
+STU2114,Female,20.0,15.5,84.2,73.4,6.6,3.0,Associate,No,Yes,Medium,74.7,4.8,76.9
+STU2064,Female,17.0,25.7,64.0,92.0,8.6,2.0,Bachelor,Yes,No,Low,63.8,5.1,85.8
+STU1504,Female,18.0,19.5,56.8,81.5,8.3,3.0,Associate,Yes,Yes,Medium,59.6,5.2,79.9
+STU1916,Female,20.0,10.5,81.3,60.6,4.9,2.0,Associate,Yes,No,High,80.3,3.4,78.3
+STU1977,Male,18.0,23.9,96.2,67.1,8.3,5.0,Bachelor,Yes,No,Medium,100.0,4.7,93.0
+STU1944,Male,16.0,20.8,88.8,85.7,6.3,5.0,Master,Yes,Yes,Medium,91.4,3.9,98.0
+STU2088,Female,18.0,16.5,88.9,97.8,8.7,1.0,Associate,Yes,No,Medium,69.8,2.7,93.7
+STU1801,Female,15.0,14.2,88.9,91.5,7.8,5.0,Bachelor,No,Yes,Medium,85.9,3.6,97.4
+STU1580,Male,16.0,28.5,90.4,87.6,8.1,3.0,Associate,Yes,No,Low,81.1,4.2,
+STU1161,Male,17.0,17.7,,76.8,7.1,0.0,High School,Yes,No,Low,88.8,3.0,88.6
+STU1681,M,17.0,14.3,,84.3,6.0,0.0,Associate,yes,No,Medium,83.6,1.7,92.2
+STU1169,Male,15.0,12.9,72.1,83.2,6.3,4.0, master ,Yes,Yes,Medium,65.8,2.7,86.7
+STU1163,Male,16.0,19.9,72.3,89.8,9.5,5.0, bachelor ,Yes,Yes,Low,97.7,4.1,100.0
+STU1822,Female,16.0,5.7,85.2,63.1,9.0,,Associate,Yes,No,Medium,88.0,4.1,69.9
+STU1706,Female,18.0,10.2,75.3,79.9,6.8,1.0,PhD,Yes,No,High,79.2,7.5,77.8
+STU2009,Female,17.0,14.0,79.2,66.6,6.9,2.0,Bachelor,Yes,Yes,Medium,,5.8,83.4
+STU1878,Male,20.0,23.8,100.0,61.2,8.0,3.0,High School,Yes,No,Medium,89.0,6.8,88.3
+STU1896,Female,16.0,26.0,79.5,46.9,7.1,1.0,High School,No,No,High,52.2,3.2,71.1
+STU1914,Female,17.0,20.1,93.0,66.5,7.0,1.0,Associate,Yes,Yes,Low,93.8,4.6,84.1
+STU1468,Female,20.0,17.6,81.9,94.0,6.6,1.0,Master,Yes,No,Medium,73.1,3.4,98.5
+STU1153,Male,20.0,6.4,78.4,78.7,5.7,5.0,High School,No,Yes,High,77.9,3.9,79.5
+STU1979,Female,20.0,15.4,82.6,74.8,8.4,5.0,High School,Yes,No,Medium,85.4,2.6,91.2
+STU2003,Male,15.0,8.7,64.8,97.4,6.8,4.0,Associate,Yes,No,Low,70.2,2.4,82.8
+STU1510,Male,16.0,16.3,83.3,65.1,7.1,3.0,High School,Yes,Yes,Medium,74.2,0.9,79.9
+STU1112,Male,15.0,25.7,86.4,42.4,6.7,2.0,Master,Yes,No,Medium,92.4,1.3,
+STU1227,Male,17.0,12.4,74.8,73.3,6.4,1.0,Bachelor,Yes,Yes,High,84.0,2.7,82.0
+STU1986,Female,19.0,16.0,55.1,95.8,8.1,3.0,Bachelor,No,No,High,84.4,3.3,94.3
+STU1852,Male,16.0,24.4,109.5,79.4,6.5,4.0,Bachelor,Yes,No,Medium,82.4,3.4,95.5
+STU1104,Female,18.0,21.1,100.0,83.5,7.8,5.0,High School,Yes,No,High,91.2,2.7,100.0
+STU1422,Male,20.0,14.2,74.3,57.6,7.7,3.0,PhD,Yes,No,Low,95.2,5.4,77.8
+STU1420,Female,15.0,10.7,88.7,80.1,8.7,4.0,Associate,Yes,No,High,78.8,2.9,86.1
+STU1625,Female,19.0,20.4,79.9,62.4,8.9,3.0,High School,Yes,Yes,High,62.4,5.3,80.0
+STU1587,male,18.0,16.8,84.8,72.0,5.4,5.0,Bachelor,Yes,No,High,77.0,3.5,88.8
+STU2061,Female,18.0,16.2,70.0,59.7,6.5,3.0, phd ,Yes,No,Medium,96.8,4.9,79.1
+STU1920,Female,19.0,26.7,91.8,47.7,7.3,5.0,PhD,Yes,Yes,High,86.2,4.2,89.1
+STU1673,Female,18.0,20.1,66.6,62.6,7.7,4.0,Bachelor,No,Yes,Medium,68.4,3.1,75.9
+STU1120,Female,15.0,16.7,90.5,70.1,5.6,4.0,Bachelor,Yes,Yes,Medium,,4.1,90.2
+STU1054,Female,18.0,21.5,67.4,68.0,7.8,5.0,Bachelor,No,No,High,86.7,5.9,84.5
+STU1152,Female,20.0,25.3,74.3,68.9,6.7,3.0,Bachelor,Yes,Yes,Medium,79.8,2.0,90.4
+STU1404,Male,15.0,17.1,76.2,93.8,6.4,4.0,Associate,Yes,Yes,Low,77.9,4.2,96.2
+STU1430,Female,20.0,18.6,79.2,80.9,7.3,5.0,High School,No,Yes,Medium,80.3,2.3,
+STU1208,Female,18.0,8.1,85.3,71.0,7.3,4.0,High School,No,No,Medium,82.0,7.2,73.8
+STU2135,Female,20.0,20.4,80.3,43.3,5.9,2.0,Bachelor,Yes,No,Medium,100.0,6.3,75.5
+STU1659,Female,18.0,12.7,100.0,73.4,5.9,6.0,Associate,Yes,No,Low,79.0,2.2,81.0
+STU2097,,19.0,10.1,100.0,99.0,7.0,2.0,Associate,Yes,No,High,87.0,3.5,96.7
+STU1233,Female,18.0,12.9,100.0,,6.2,3.0,Associate,Yes,Yes,Low,88.2,2.3,97.8
+STU1009,Male,15.0,22.2,100.0,46.2,5.0,0.0,Bachelor,Yes,No,Low,90.4,2.8,79.1
+STU1160,Female,20.0,9.9,84.9,72.9,6.2,3.0,High School,Yes,No,Medium,68.0,3.9,76.5
+STU1037,Male,20.0,9.9,78.6,74.8,8.3,4.0,High School,No,Yes,Medium,61.2,6.6,72.6
+STU1453,Female,16.0,14.2,83.9,79.3,7.5,3.0,Bachelor,Yes,No,Low,81.0,2.8,84.8
+STU1652,Female,18.0,16.8,88.7,81.0,7.5,4.0,High School,No,No,High,87.1,2.7,96.4
+STU1254,male,18.0,17.6,81.4,42.5,7.7,2.0,High School,Yes,Yes,Medium,80.7,3.2,74.9
+STU1304,Female,17.0,24.6,82.5,72.5,8.0,5.0,Bachelor,Yes,Yes,Medium,85.2,4.5,89.8
+STU1897,Male,16.0,17.8,85.5,95.7,6.5,1.0,High School,No,No,Low,97.1,3.6,89.3
+STU2049,Female,18.0,,59.0,65.6,9.1,5.0,Master,Yes,Yes,Low,60.6,5.6,87.5
+STU1881,Male,16.0,15.3,82.5,55.0,6.3,0.0,Master,Yes,Yes,Medium,84.5,5.2,72.8
+STU1572,Female,19.0,13.4,95.1,61.6,7.0,2.0,High School,Yes,No,Medium,77.7,2.1,77.9
+STU1624,Male,19.0,20.5,100.0,75.8,7.9,1.0,Master,Yes,Yes,Medium,100.0,2.5,100.0
+STU2145,Male,15.0,12.3,80.9,48.6,7.1,4.0,,Yes,No,Low,83.7,4.2,69.7
+STU2031,Female,16.0,18.6,87.4,67.3,,6.0,High School,Yes,No,Low,72.8,4.5,86.3
+STU2146,Male,20.0,9.8,86.6,62.7,5.9,2.0,Master,Yes,No,Medium,81.8,3.0,80.4
+STU1263,Male,15.0,8.1,68.3,77.0,7.0,2.0,High School,Yes,No,Medium,58.2,4.4,76.5
+STU1611,Female,18.0,21.7,81.3,68.7,6.3,4.0,Associate,No,No,Low,96.7,4.1,80.2
+STU1298,Female,16.0,8.2,86.9,79.8,6.1,4.0,High School,Yes,Yes,High,82.7,3.8,82.9
+STU1990,Female,19.0,17.2,66.3,75.6,5.7,1.0,Master,Yes,No,High,69.5,4.1,79.3
+STU1415, Male ,18.0,14.4,78.4,84.7,9.1,2.0,Master,Yes,Yes,Medium,88.8,2.5,93.3
+STU1151,Female,16.0,27.7,76.5,73.1,8.1,4.0,Associate,Yes,No,High,74.3,,96.3
+STU1946,Male,16.0,13.6,66.4,,8.1,1.0,Bachelor,Yes,No,Low,61.7,5.2,78.3
+STU1473,Male,16.0,11.5,78.8,53.0,8.2,5.0,PhD,No,No,Medium,82.0,8.0,75.5
+STU1953,Male,20.0,19.3,86.5,54.8,6.2,4.0,High School,Yes,No,Medium,98.0,4.0,76.0
+STU1988,Male,15.0,15.6,89.2,86.7,7.2,2.0,High School,Yes,No,High,80.2,2.2,95.0
+STU1779,Female,17.0,22.2,85.1,71.2,6.9,0.0,PhD,Yes,No,Low,72.3,5.0,92.2
+STU1641,Female,19.0,14.1,94.1,55.7,6.0,0.0,High School,Yes,No,Medium,83.5,3.3,76.5
+STU2043,Female,15.0,21.3,81.5,71.1,5.4,3.0,High School,Yes,No,Medium,80.0,2.9,84.6
+STU2143,Female,16.0,20.0,82.7,65.8,6.3,6.0,High School,Yes,No,Low,76.4,2.1,83.1
+STU1551,Male,15.0,28.2,71.2,55.9,6.7,1.0,Master,No,Yes,High,,2.6,82.7
+STU1640,Female,18.0,23.4,100.0,65.7,7.1,4.0,High School,Yes,No,Medium,68.8,3.8,86.0
+STU1936,Male,19.0,14.3,85.4,64.6,7.2,5.0,High School,Yes,Yes,Medium,94.4,5.8,82.7
+STU1929,Female,16.0,12.9,,64.3,,1.0,Master,Yes,Yes,High,96.1,4.3,84.1
+STU1489,Female,16.0,16.6,88.9,74.9,7.3,1.0,High School,Yes,Yes,High,84.9,3.9,87.0
+STU1820,Male,16.0,,84.6,80.6,,0.0,High School,Yes,No,Low,69.4,5.3,77.7
+STU1711,Female,17.0,18.2,73.9,81.4,6.4,5.0,PhD,Yes,Yes,Low,80.1,3.0,95.8
+STU2081,Male,20.0,4.6,87.1,55.2,6.7,0.0,High School,Yes,Yes,Medium,82.7,6.5,63.0
+STU1148,Female,18.0,9.9,76.8,86.6,8.5,3.0,PhD,Yes,No,High,84.2,5.4,96.7
+STU1147,Male,17.0,9.1,81.1,89.0,8.0,2.0,High School,Yes,Yes,Medium,67.7,,86.5
+STU2175,Female,15.0,7.8,91.9,82.2,7.2,6.0,Associate,Yes,Yes,Medium,92.9,6.9,93.2
+STU1963,Male,19.0,4.7,88.5,,6.9,4.0,PhD,No,No,Low,84.6,1.1,86.4
+STU1346,Female,16.0,4.2,65.8,77.1,6.2,5.0,Master,Yes,Yes,Medium,67.4,2.4,78.1
+STU1403,,17.0,23.1,76.9,65.7,7.6,5.0, high school ,Yes,No,Low,65.8,3.9,87.2
+STU1932,Male,17.0,15.4,78.3,53.9,6.2,5.0,Bachelor,No,Yes,Medium,86.0,4.5,67.3
+STU1955,Female,17.0,15.1,90.2,58.9,6.7,3.0,Associate,Yes,No,High,89.6,3.2,87.8
+STU2125,Male,17.0,25.4,76.7,80.0,5.5,,Associate,Yes,No,Low,95.3,4.3,96.4
+STU1660,Male,19.0,6.5,90.2,80.2,6.9,2.0,Bachelor,Yes,No,Medium,86.3,5.4,84.8
+STU1464,Male,20.0,21.0,,83.4,4.6,1.0,Bachelor,Yes,No,High,67.9,1.7,96.0
+STU1187,Male,19.0,1.0,73.0,94.9,5.9,4.0,High School,No,No,High,72.2,1.7,85.0
+STU1609,Female,19.0,17.0,78.5,74.9,8.2,4.0,High School,Yes,Yes,Low,73.2,4.0,77.7
+STU1144,Female,15.0,21.9,93.5,85.7,7.9,6.0,High School,Yes,No,Medium,71.1,1.8,87.9
+STU1752,Male,19.0,21.2,71.6,86.2,8.2,0.0,Associate,Yes,Yes,Low,75.2,2.2,89.9
+STU1982,Female,16.0,18.4,79.0,60.9,9.0,0.0,Associate,Yes,No,Medium,71.9,4.9,73.9
+STU1198,Female,20.0,16.2,81.2,64.5,5.9,4.0,Associate,Yes,No,Medium,75.8,1.8,83.4
+STU1884,Male,18.0,6.2,76.5,67.6,6.3,5.0,Associate,No,Yes,Medium,80.1,,76.2
+STU1280,Female,20.0,15.9,70.7,76.1,8.9,3.0,High School,Yes,Yes,Medium,71.4,2.2,82.2
+STU1294,Male,17.0,16.6,75.4,96.3,8.8,4.0,Bachelor,Yes,No,Medium,81.2,4.2,100.0
+STU2089,Male,18.0,13.2,74.2,67.5,6.8,0.0,,Yes,Yes,Medium,93.4,2.2,79.0
+STU1401,Male,15.0,,90.1,55.8,6.8,2.0,PhD,Yes,Yes,Medium,93.5,1.7,84.1
+STU1123,Male,16.0,20.6,85.1,65.4,6.7,2.0,Associate,Yes,No,Low,79.8,2.9,79.8
+STU1203,Female,19.0,21.0,72.7,75.6,8.0,4.0,Bachelor,Yes,No,High,85.8,4.9,91.2
+STU1836,Female,16.0,24.7,62.4,72.5,6.4,1.0,High School,No,No,Medium,72.1,3.7,86.6
+STU1247,Female,18.0,27.0,80.5,83.8,6.3,1.0,Associate,Yes,Yes,High,71.6,2.7,97.5
+STU2140,Female,17.0,19.7,80.1,70.7,6.5,0.0,,Yes,Yes,Medium,,2.7,85.0
+STU1385,Male,16.0,19.6,85.2,59.9,5.4,0.0,Associate,yes,No,High,86.2,4.9,75.3
+STU1855,Male,18.0,22.5,90.7,63.0,8.1,2.0,Master,No,No,Low,94.7,1.1,87.4
+STU1220,Male,18.0,11.8,,73.5,9.1,2.0,Bachelor,Yes,No,Medium,77.2,3.2,85.8
+STU1642,Female,19.0,11.0,73.3,74.4,7.8,,Bachelor,Yes,No,Low,91.9,1.4,84.6
+STU1002,Male,19.0,17.0,68.2,64.0,7.8,0.0,Bachelor,No,Yes,Medium,69.3,4.4,72.9
+STU1113,Male,17.0,10.9,58.5,74.3,8.1,1.0,PhD,No,No,Medium,75.9,3.7,72.5
+STU1699,Female,17.0,23.5,91.3,49.0,8.3,4.0,Bachelor,Yes,Yes,Low,86.6,3.5,83.6
+STU1952,Male,17.0,5.5,77.3,47.7,8.0,3.0,Master,Yes,Yes,High,100.0,6.4,69.2
+STU2079,Female,20.0,17.2,74.8,60.6,8.3,6.0,Bachelor,Yes,No,Medium,93.8,3.5,85.1
+STU1442,Male,17.0,11.9,88.2,60.5,7.2,1.0,High School,Yes,Yes,,69.1,3.8,75.8
+STU1664,Male,16.0,4.3,90.3,81.7,7.6,5.0,Bachelor,No,Yes,Medium,88.1,3.6,83.6
+STU1193,Male,16.0,7.4,88.8,57.1,8.0,4.0,Associate,yes,No,Medium,85.2,2.4,73.1
+STU1318,Female,20.0,,84.9,68.9,6.4,6.0,Associate,Yes,No,Medium,84.7,5.2,82.0
+STU1649,Female,18.0,1.4,79.1,70.0,7.3,6.0,Associate,No,No,Medium,72.1,3.1,79.3
+STU1710,Male,15.0,10.4,95.7,74.7,6.6,3.0,Master,Yes,Yes,High,91.1,2.6,84.6
+STU1973,Male,16.0,11.2,85.4,70.5,6.4,5.0,Bachelor,Yes,No,High,87.3,0.5,91.7
+STU1628,Male,19.0,9.2,87.4,62.1,7.0,2.0,High School,No,Yes,Low,85.0,3.3,73.2
+STU1633,Male,16.0,26.2,72.6,72.1,7.5,2.0,Bachelor,Yes,No,Medium,72.9,5.8,92.3
+STU2172,Female,15.0,11.2,77.5,49.9,7.9,2.0,Bachelor,Yes,Yes,High,67.4,3.7,67.7
+STU2107,M,18.0,10.3,100.0,77.7,7.1,3.0,Associate,No,No,Medium,81.6,3.4,87.9
+STU1796,Male,20.0,15.2,73.5,61.5,7.2,0.0,Bachelor,Yes,No,High,81.6,5.0,78.4
+STU1646,Female,17.0,15.8,93.9,99.0,7.6,3.0,Bachelor,Yes,Yes,Medium,86.5,4.1,100.0
+STU2013,Male,16.0,25.1,86.5,56.2,4.6,4.0,Bachelor,No,Yes,Medium,96.1,5.9,78.2
+STU1557,Male,18.0,18.2,66.1,69.7,6.8,5.0,PhD,Yes,Yes,High,68.8,5.3,85.9
+STU1682,Male,16.0,1.8,72.8,49.8,8.2,3.0,High School,Yes,Yes,High,83.2,4.7,68.4
+STU1578,Female,19.0,18.8,92.1,99.0,8.6,2.0,,Yes,Yes,Medium,67.2,1.6,99.3
+STU1525,Male,17.0,16.0,98.1,96.9,7.0,6.0,High School,Yes,No,Low,88.9,1.9,100.0
+STU2060,Female,16.0,16.6,70.6,91.4,6.9,5.0,Bachelor,Yes,No,Medium,75.3,0.5,95.3
+STU1541,Female,18.0,15.2,93.3,80.6,6.8,5.0,Bachelor,Yes,Yes,Medium,90.7,5.7,94.2
+STU1749,Female,20.0,16.7,86.0,60.1,5.9,3.0,High School,Yes,No,Low,68.8,2.8,72.9
+STU2110,Male,20.0,19.9,99.4,71.0,5.0,0.0,,Yes,No,Medium,79.4,5.7,85.8
+STU1485,Male,17.0,22.6,62.1,92.2,7.4,1.0,Associate,Yes,No,High,71.0,1.8,95.7
+STU1096,Female,17.0,24.1,100.0,50.9,9.1,0.0,Associate,Yes,Yes,High,93.2,5.2,83.8
+STU2021,Female,19.0,13.6,65.6,64.9,5.9,6.0,High School,Yes,No,Low,69.6,2.8,71.5
+STU1564,Female,18.0,19.3,64.2,57.2,5.8,6.0,PhD,Yes,Yes,Low,64.6,4.4,77.6
+STU1743,,15.0,16.6,82.6,44.5,7.5,1.0,,Yes,Yes,High,63.9,3.9,71.5
+STU1864,Female,19.0,11.3,76.9,85.3,6.8,2.0,High School,Yes,Yes,Low,82.0,2.9,86.8
+STU1892,Female,19.0,11.7,91.7,85.2,5.9,1.0,High School,No,No,High,85.1,2.3,87.8
+STU2039,Male,15.0,12.2,81.4,90.0,9.3,0.0,Associate,Yes,No,Medium,86.4,4.8,84.9
+STU1207,Male,19.0,24.5,91.0,87.3,6.6,3.0,Bachelor,Yes,No,High,78.9,4.0,96.0
+STU1393,Female,18.0,21.3,83.7,75.3,,4.0,Bachelor,Yes,Yes,High,76.0,1.3,100.0
+STU1795,Male,15.0,27.6,71.7,73.7,6.0,4.0,PhD,Yes,No,High,90.0,3.9,99.2
+STU1871,Female,20.0,18.3,87.3,41.3,4.7,6.0,Associate,Yes,No,Low,81.4,4.0,72.0
+STU1398,Male,18.0,16.3,100.0,,8.1,0.0,Bachelor,No,Yes,High,89.5,2.7,89.1
+STU1767,Male,19.0,11.8,59.8,46.2,7.4,6.0,High School,Yes,No,High,57.7,3.2,63.7
+STU2100,Male,17.0,27.9,78.3,78.3,8.9,6.0,Bachelor,Yes,Yes,Medium,79.0,2.7,100.0
+STU2029,Female,16.0,9.1,84.4,77.9,4.9,3.0,Bachelor,No,Yes,Medium,90.7,4.3,85.0
+STU1643,Male,20.0,21.4,88.5,65.6,8.5,0.0,High School,No,Yes,High,77.8,3.8,84.0
+STU1613,Female,18.0,21.7,89.6,70.1,8.3,1.0,Bachelor,Yes,No,High,89.1,5.8,87.1
+STU1961,Female,15.0,15.0,100.0,55.8,8.0,0.0,Bachelor,Yes,Yes,,80.7,4.2,77.9
+STU1726,Male,17.0,19.9,74.5,69.8,7.3,1.0,High School,No,Yes,Medium,70.3,2.1,85.9
+STU1684,Male,18.0,10.9,81.4,72.7,4.5,2.0,Bachelor,Yes,Yes,Low,82.5,2.9,78.7
+STU1099,Male,17.0,20.7,76.7,75.2,9.2,6.0,Associate,Yes,No,High,63.3,0.5,95.3
+STU1805,Male,99.0,19.9,89.7,50.2,5.5,3.0,Bachelor,Yes,No,Medium,82.7,3.6,73.2
+STU1407,Male,17.0,18.5,83.6,56.9,6.7,0.0,Bachelor,No,Yes,Low,54.2,,66.9
+STU1503,Female,20.0,18.2,81.5,63.8,7.2,1.0,Associate,yes,No,Medium,74.8,3.7,79.1
+STU2072,Female,19.0,20.1,90.6,61.6,8.4,3.0,Associate,Yes,No,Medium,80.5,4.1,80.9
+STU2057,Female,18.0,23.1,76.8,84.6,6.4,2.0,High School,No,Yes,Medium,69.8,3.9,91.0
+STU1930,Female,16.0,18.2,88.6,57.4,7.9,6.0,High School,Yes,No,Low,81.3,3.9,81.7
+STU1780,Female,17.0,25.9,68.1,57.9,8.0,6.0,Bachelor,Yes,Yes,High,75.4,5.0,82.9
+STU1201,Female,18.0,10.2,83.5,60.8,8.6,2.0,High School,Yes,No,High,83.4,3.0,75.0
+STU1135,Female,17.0,9.8,80.6,77.3,7.8,3.0,Master,Yes,Yes,High,85.2,4.1,80.6
+STU2052,Male,20.0,19.4,74.8,62.2,6.0,2.0,Bachelor,Yes,Yes,Medium,72.8,5.7,78.4
+STU1041,Male,15.0,21.7,86.9,65.9,6.7,3.0,PhD,Yes,No,High,99.7,3.5,87.6
+STU2018,Female,18.0,22.8,82.1,70.5,7.3,6.0,Associate,Yes,No,Low,100.0,5.0,89.3
+STU1231,Male,15.0,9.0,94.3,62.7,7.6,4.0,Associate,Yes,No,Medium,84.0,3.3,80.2
+STU1379,Male,17.0,13.3,93.6,77.3,4.8,0.0,Bachelor,Yes,No,Low,83.3,5.5,84.7
+STU1289,Female,20.0,17.5,94.2,40.3,7.2,6.0,High School,Yes,Yes,Medium,82.6,5.1,72.2
+STU1419,Male,17.0,12.2,85.3,91.6,5.1,5.0,High School,Yes,No,High,68.0,3.9,85.8
+STU1392,Male,15.0,17.8,76.9,80.2,7.0,1.0,High School,Yes,No,High,79.6,3.1,88.2
+STU1593,Male,20.0,14.8,88.8,55.2,8.4,1.0,Master,No,No,Medium,78.5,3.6,75.3
+STU2087,Female,16.0,13.2,74.1,57.1,6.4,3.0,PhD,Yes,Yes,Low,85.5,2.2,78.4
+STU1648,Female,17.0,14.3,,64.8,7.6,0.0,Bachelor,Yes,Yes,High,70.5,2.3,83.7
+STU1521,Female,15.0,11.9,88.0,87.5,6.0,2.0,Associate,Yes,No,Low,76.3,2.4,89.6
+STU1065,Female,17.0,16.5,81.4,89.6,7.4,2.0,Associate,Yes,No,High,100.0,2.7,95.9
+STU1015,Male,19.0,25.7,84.6,72.3,7.4,1.0,High School,Yes,Yes,High,78.0,3.9,91.9
+STU2065,Male,18.0,,84.5,68.9,7.2,2.0,Associate,Yes,No,High,79.5,4.5,86.7
+STU1493,Female,15.0,7.3,76.3,80.3,4.0,5.0,Master,Yes,Yes,High,82.3,3.1,83.7
+STU1380,Female,17.0,25.2,66.4,69.8,5.3,6.0,Bachelor,Yes,Yes,High,96.9,6.6,87.6
+STU1188,Male,18.0,23.9,100.0,75.3,6.2,4.0,High School,Yes,Yes,High,89.0,3.0,100.0
+STU1764,Male,18.0,21.6,87.6,65.7,7.4,5.0,High School,Yes,Yes,High,76.8,3.7,87.2
+STU1217,Male,16.0,3.0,88.3,62.0,8.6,0.0,High School,Yes,No,Low,89.0,2.4,62.1
+STU1792,Male,16.0,19.9,69.8,77.1,6.7,0.0,High School,Yes,No,,87.1,5.4,78.7
+STU2077,Female,16.0,10.4,66.3,72.4,6.1,5.0,Bachelor,Yes,No,Medium,72.1,1.6,83.0
+STU1879,Female,20.0,10.9,68.0,71.7,6.5,0.0,Bachelor,No,No,Medium,70.2,2.5,72.1
+STU1338,Female,17.0,14.6,87.6,56.4,6.9,0.0,Bachelor,Yes,No,Low,80.8,2.4,79.7
+STU1720,Female,17.0,14.2,82.5,96.7,6.8,3.0,,Yes,Yes,High,77.5,3.0,100.0
+STU1296,Female,18.0,17.3,78.5,76.4,7.5,6.0,Bachelor,Yes,Yes,High,77.3,3.1,87.6
+STU2017,Female,18.0,5.5,89.7,68.2,5.7,4.0,,Yes,Yes,Medium,81.8,2.1,83.1
+STU1456,Male,15.0,5.0,84.5,45.0,7.0,5.0,Associate,Yes,Yes,High,83.0,4.3,71.4
+STU1816,Female,18.0,14.5,92.8,70.3,7.4,2.0,High School,Yes,No,High,100.0,2.9,92.9
+STU1270,Male,15.0,18.4,91.9,81.4,6.0,4.0,Associate,Yes,No,High,84.8,1.9,96.9
+STU1996,Male,17.0,5.7,64.5,71.3,6.6,4.0,High School,Yes,Yes,Medium,68.5,5.8,72.1
+STU1202,Female,17.0,21.9,67.1,68.2,7.4,5.0,PhD,Yes,Yes,High,,1.6,90.6
+STU1162,Female,15.0,6.8,100.0,61.5,8.1,1.0,High School,Yes,Yes,Medium,90.0,2.9,74.2
+STU1730,Female,17.0,22.7,79.0,95.4,7.2,4.0,Bachelor,Yes,Yes,Low,84.9,4.9,99.3
+STU1402,Female,17.0,19.1,70.4,75.8,6.3,1.0,Bachelor,Yes,Yes,Low,75.1,3.3,82.9
+STU1703,Male,17.0,27.8,81.6,77.8,8.7,1.0,Master,Yes,Yes,Medium,69.2,4.1,94.4
+STU2130,Female,19.0,16.1,100.0,59.4,8.3,2.0,High School,Yes,No,Medium,90.0,2.3,81.7
+STU1566,Female,16.0,24.0,94.6,75.8,7.2,0.0,High School,Yes,No,Medium,88.1,3.1,87.8
+STU2022,Female,19.0,15.5,65.5,66.5,7.1,,Bachelor,Yes,No,Medium,68.8,4.7,79.5
+STU2026,Male,16.0,6.5,86.0,70.1,7.1,3.0,High School,Yes,Yes,Medium,86.5,3.2,77.5
+STU2105,Male,17.0,22.6,84.9,76.9,9.3,4.0,PhD,No,Yes,Low,79.8,5.1,91.2
+STU1206,Male,17.0,11.1,100.0,58.3,7.5,5.0,Bachelor,Yes,Yes,Medium,92.1,5.0,84.9
+STU1035,male,17.0,11.7,96.5,79.9,6.1,4.0,Master,Yes,No,Medium,76.6,0.5,94.6
+STU1776,Female,15.0,22.8,83.6,79.0,5.5,4.0,Associate,Yes,No,Medium,75.0,5.1,87.1
+STU1509,Female,20.0,10.0,82.8,81.7,7.3,4.0,High School,Yes,No,Low,78.3,1.8,86.5
+STU1585,Female,19.0,18.2,71.0,64.0,8.2,5.0,High School,Yes,No,High,83.9,0.8,84.6
+STU1092,Female,20.0,19.5,91.4,41.7,6.5,2.0,Bachelor,Yes,Yes,Medium,87.5,2.4,72.4
+STU1898,Male,16.0,13.1,93.3,50.6,8.8,0.0,Bachelor,Yes,Yes,Medium,83.6,2.1,74.3
+STU1565,Female,17.0,23.6,,83.4,7.2,4.0,Bachelor,Yes,Yes,Medium,69.3,3.1,97.3
+STU1777,Female,18.0,19.5,76.8,76.9,5.5,1.0,Master,No,No,Low,78.9,3.5,86.1
+STU1242,Female,16.0,13.8,100.0,77.7,7.2,6.0,Bachelor,Yes,No,Low,100.0,5.0,86.6
+STU1014,Female,17.0,14.1,73.7,77.6,5.3,1.0,High School,No,Yes,High,,4.3,80.1
+STU1316,Male,18.0,28.4,62.9,60.7,8.7,3.0,High School,Yes,Yes,Medium,66.4,3.2,78.6
+STU1601,Male,20.0,25.6,87.1,49.7,8.5,5.0,Bachelor,Yes,No,Medium,77.3,6.2,81.3
+STU1388,Female,19.0,19.5,75.3,60.8,6.4,2.0,Master,Yes,No,Low,90.7,5.2,75.3
+STU1167,Female,17.0,3.1,90.9,45.2,8.1,3.0,Master,Yes,Yes,Medium,86.7,4.5,66.9
+STU1841,Male,20.0,19.2,92.3,74.4,9.7,3.0,High School,No,Yes,High,76.1,6.0,84.0
+STU1021,Female,,18.4,85.2,87.2,6.2,1.0,High School,No,No,Medium,91.5,4.1,85.8
+STU1647,Male,18.0,,62.4,39.8,6.8,4.0,Master,No,Yes,Medium,70.4,5.5,69.8
+STU2155,Female,16.0,22.0,94.2,60.6,7.7,4.0,High School,Yes,No,High,80.7,4.0,90.6
+STU1832,Female,19.0,25.4,74.3,73.8,,0.0,Associate,No,Yes,Medium,71.3,1.7,83.6
+STU1563,Female,15.0,6.7,92.8,66.8,6.4,5.0,Associate,Yes,No,High,69.6,3.4,84.1
+STU2171,Male,17.0,17.0,76.5,53.2,8.2,0.0,Bachelor,Yes,No,High,72.1,3.4,66.7
+STU1687,Male,19.0,7.6,87.2,78.8,,0.0,Master,Yes,No,Low,89.8,1.7,90.5
+STU1958,Female,17.0,7.3,62.3,41.3,7.0,5.0,High School,No,Yes,Low,70.9,3.1,52.0
+STU1190,Male,15.0,12.7,97.3,80.3,5.0,1.0,Master,No,No,Medium,90.2,2.5,90.2
+STU1976,Female,16.0,21.7,85.7,56.8,6.5,4.0,High School,Yes,No,Low,66.9,3.5,79.8
+STU1700,Male,16.0,29.6,63.1,52.2,6.1,0.0,PhD,Yes,Yes,Medium,74.0,6.2,78.7
+STU1511,Male,16.0,15.9,92.9,74.5,7.2,3.0,High School,Yes,No,Low,75.9,4.5,79.1
+STU2083,Female,17.0,8.0,71.6,99.0,7.0,2.0,Master,Yes,No,Low,71.8,4.4,90.6
+STU1475,Male,17.0,15.4,85.7,60.1,8.2,4.0,PhD,Yes,No,High,85.8,6.8,80.7
+STU1857,Female,15.0,18.6,88.8,59.8,6.7,3.0,High School,Yes,Yes,Low,83.3,3.3,77.7
+STU1748,Male,17.0,10.9,89.2,48.2,6.0,0.0,Master,Yes,No,Low,76.0,3.4,63.8
+STU1253,Male,16.0,19.5,74.0,66.6,5.9,0.0,Master,Yes,Yes,High,85.5,7.0,81.9
+STU1022,Male,17.0,13.5,66.5,89.8,8.0,6.0,High School,Yes,Yes,Medium,68.8,5.3,87.7
+STU1460,Female,19.0,15.7,82.3,33.6,5.1,4.0,High School,Yes,Yes,Low,80.4,5.1,66.6
+STU1277,Male,17.0,18.1,88.5,61.9,5.7,4.0,Master,Yes,Yes,,82.2,4.4,85.1
+STU1956,Female,20.0,22.7,68.4,75.1,7.0,5.0,Associate,Yes,No,Medium,79.8,2.5,86.6
+STU1386,Female,17.0,22.1,76.3,94.1,7.9,6.0,Associate,Yes,Yes,Medium,83.0,3.9,100.0
+STU1806,Male,17.0,18.0,80.3,55.1,7.9,0.0,PhD,Yes,Yes,Low,97.0,2.2,84.1
+STU1344,Female,20.0,14.4,95.2,69.3,8.0,3.0,High School,Yes,Yes,High,77.2,4.0,85.4
+STU1770,Female,19.0,15.7,70.0,,6.7,5.0,Bachelor,Yes,Yes,Medium,86.5,4.3,78.1
+STU1131,Male,17.0,23.0,80.9,76.4,8.3,4.0,Master,Yes,Yes,Medium,80.0,3.4,92.9
+STU1872,Male,16.0,4.6,81.2,78.2,6.8,6.0,High School,Yes,Yes,Medium,86.1,2.2,81.0
+STU2124,Male,16.0,15.5,67.9,,6.9,0.0,Master,Yes,No,Low,70.5,6.6,79.8
+STU1088,Male,18.0,17.6,76.4,55.5,7.0,5.0,Master,Yes,Yes,Medium,99.3,0.5,81.1
+STU1331,Female,19.0,5.3,90.5,74.2,6.2,1.0,PhD,Yes,No,Medium,68.7,3.7,80.9
+STU1467,Female,17.0,16.7,75.3,74.8,7.0,4.0,High School,Yes,No,High,79.0,6.4,87.2
+STU1122,Female,20.0,14.1,72.3,85.1,6.0,0.0,PhD,Yes,No,Low,73.9,4.3,82.5
+STU2045,Male,17.0,20.1,100.0,70.2,8.3,3.0,High School,No,No,Low,81.0,2.5,85.8
+STU2096,Male,20.0,20.7,85.1,69.2,6.7,3.0,Bachelor,No,Yes,High,73.7,5.7,90.8
+STU2131,Female,15.0,17.3,81.8,86.2,5.6,3.0,Bachelor,No,Yes,Medium,86.1,2.9,90.0
+STU1861,Female,19.0,25.2,87.1,74.8,7.5,6.0,High School,yes,No,Low,80.5,5.1,88.3
+STU2127,Female,17.0,18.0,88.8,64.1,7.0,6.0,Bachelor,Yes,No,Medium,79.3,4.6,90.1
