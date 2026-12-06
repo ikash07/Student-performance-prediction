@@ -1,0 +1,18 @@
+=== STUDENT PERFORMANCE PREDICTION (SIMPLE ML PROJECT) ===
+
+[1] Raw Data Loaded: 510 rows, 7 columns
+    Missing values: 56, Duplicates: 10
+[2] Cleaned Data Saved: 495 rows (0 missing values)
+[3] Split: 396 train / 99 test samples
+
+[4] Model Comparison:
+            Model  R2 Score    MAE
+Linear Regression    0.8343 2.5854
+    Random Forest    0.7742 2.9913
+    Best Model: Linear Regression
+
+[5] Sample Student Predictions:
+ study_hours  attendance  previous_score  sleep_hours  internet_access  predicted_score
+          22          92              82          7.5                1            97.03
+          14          78              66          6.5                1            80.11
+           6          55              45          5.0                0            56.50
